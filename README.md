@@ -16,10 +16,8 @@ Les chapitres français sont classés dans `Volume1/FR/`. Les cartes mentales so
 - Chaque chapitre comprend des objectifs, des explications, un exemple pédagogique, un exercice, des questions de compréhension, un résumé et une carte mentale.
 - Format visé : livre broché 6 × 9 pouces, au moins 350 pages pour le volume complet. La pagination sera vérifiée lors de la mise en page.
 
-## Plan de travail
-
-Voir [TABLE-OF-CONTENTS.md](TABLE-OF-CONTENTS.md).
-
 ## État du dépôt
 
-Le dépôt est initialisé avec le chapitre 9 et sa carte mentale. Les chapitres précédents ont été rédigés dans une conversation antérieure, mais leur texte intégral n’est pas présent dans les fichiers de travail accessibles pour ce commit. Ils ne sont pas recréés de mémoire afin de préserver le manuscrit validé.
+Les chapitres 1 à 9 récupérés sont présents dans le dépôt. Chaque chapitre dispose d’une carte mentale intégrée à son fichier Markdown et conservée comme image dans le dossier `mindmaps/`.
+
+Le plan complet du volume est disponible dans [TABLE-OF-CONTENTS.md](TABLE-OF-CONTENTS.md).
