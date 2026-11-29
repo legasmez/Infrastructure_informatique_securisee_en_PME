@@ -1,66 +1,54 @@
 # Volume 1 — Évaluer et concevoir une infrastructure sécurisée
 
-Plan de travail établi à partir du périmètre éditorial retenu. Les intitulés pourront être ajustés lors de la relecture complète.
+Les chapitres sont ajoutés au dépôt un par un, avec leur carte mentale radiale.
 
 ## Chapitre 1 — L’infrastructure au service de l’activité
 
-- Rôle de l’infrastructure informatique
-- Dépendances entre services et activités
-- Disponibilité et continuité de l’activité
+[Lire le chapitre 1](Volume1/FR/chapter-01-infrastructure-au-service-de-lactivite.md)
 
 ## Chapitre 2 — Menaces, incidents et conséquences métier
 
-- Menace, vulnérabilité, incident et risque
-- Scénarios de menace courants en PME
-- Conséquences sur les opérations et les données
+[Lire le chapitre 2](Volume1/FR/chapter-02-menaces-incidents-et-consequences-metier.md)
 
 ## Chapitre 3 — Identifier les actifs essentiels
 
-- Données, postes, serveurs et services
-- Propriétaires et responsables métier
-- Criticité et dépendances
+[Lire le chapitre 3](Volume1/FR/chapter-03-identifier-les-actifs-essentiels.md)
 
 ## Chapitre 4 — Réaliser un inventaire exploitable
 
-- Périmètre et sources d’information
-- Contenu d’un inventaire maintenable
-- Mise à jour et responsabilités
+[Lire le chapitre 4](Volume1/FR/chapter-04-realiser-un-inventaire-exploitable.md)
 
 ## Chapitre 5 — Cartographier les connexions et les dépendances
 
-- Connexions internes et externes
-- Services, flux et dépendances
-- Représentation et validation de la cartographie
+[Lire le chapitre 5](Volume1/FR/chapter-05-cartographier-les-connexions-et-dependances.md)
 
 ## Chapitre 6 — Identifier les comptes, les prestataires et les responsabilités
 
-- Comptes utilisateurs, techniques et privilégiés
-- Accès des prestataires
-- Rôles, responsabilités et révocation
+[Lire le chapitre 6](Volume1/FR/chapter-06-identifier-comptes-prestataires-responsabilites.md)
 
 ## Chapitre 7 — Évaluer les risques selon leurs conséquences sur l’activité
 
-- Scénarios de risque
-- Gravité, vraisemblance et incertitudes
-- Priorités de traitement et limites de l’évaluation
+[Lire le chapitre 7](Volume1/FR/chapter-07-evaluer-les-risques-consequences-activite.md)
 
 ## Chapitre 8 — Définir les priorités avec un budget et une équipe limités
 
-- Critères de priorisation
-- Responsables, échéances et preuves
-- Registre d’actions et arbitrages
+[Lire le chapitre 8](Volume1/FR/chapter-08-definir-priorites-budget-equipe-limites.md)
 
 ## Chapitre 9 — Concevoir une architecture cible adaptée à la PME
 
-- Besoins métier et architecture cible
-- Zones de confiance et flux
-- Administration, accès distants et exploitation
+[Lire le chapitre 9](Volume1/FR/chapter-09-concevoir-architecture-cible-adaptee-pme.md)
 
 ## Chapitre 10 — Documenter l’existant et les décisions
 
+À rédiger.
+
 ## Chapitre 11 — Construire une feuille de route de sécurisation
 
+À rédiger.
+
 ## Chapitre 12 — Vérifier les bases : mises à jour, comptes, sauvegardes et accès
+
+À rédiger.
 
 ## Projet final
 
