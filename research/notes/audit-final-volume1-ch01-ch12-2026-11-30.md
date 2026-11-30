@@ -2,7 +2,7 @@
 
 **Date du contrôle :** 30 novembre 2026  
 **Périmètre :** chapitres 1 à 12 du volume 1, cartes mentales, cohérence avec le plan pédagogique détaillé, références officielles citées dans les manuscrits.  
-**État :** contrôle documentaire et éditorial terminé pour les douze chapitres. Le projet final n’est pas encore rédigé et la pagination n’a pas encore été mesurée.
+**État :** contrôle documentaire et éditorial des douze chapitres et du projet final effectué. Les références des chapitres 1 à 9 ont été harmonisées le 30 novembre 2026 ; la relecture transversale et la pagination en maquette restent à faire.
 
 ## Conclusion générale
 
@@ -52,7 +52,7 @@ Les références principales ont été contrôlées sur les sites officiels cons
 - Cybermalveillance.gouv.fr, [Comment piloter sa cybersécurité ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), page mise à jour le 5 octobre 2026. Elle recommande notamment de piloter les actions et de les prioriser selon leur criticité, leur coût et leur efficacité.
 - CNIL, [Guide de la sécurité des données personnelles, édition 2024](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles), ainsi que ses fiches sur [l’authentification](https://www.cnil.fr/fr/securite-authentifier-les-utilisateurs) et [les sauvegardes](https://www.cnil.fr/fr/securite-sauvegarder). Les mesures CNIL doivent rester présentées dans leur champ de protection des données personnelles et ne pas être généralisées sans qualification.
 
-Les références des chapitres 10 à 12 sont désormais liées directement aux sources. Les références des chapitres 1 à 9 demeurent à harmoniser : compléter, lorsque c’est possible, les titres exacts, URLs directes, dates ou versions et dates de consultation. Revalider les sources dynamiques juste avant publication.
+Les références des chapitres 1 à 9 ont été harmonisées le 30 novembre 2026 : titres exacts, liens directs, dates ou versions disponibles, dates de consultation et notes de portée ont été ajoutés. Une vérification ciblée a permis de corriger notamment le lien des Mesures Cyber Préventives Prioritaires et la version courante du guide ANSSI d’administration sécurisée. Les sources des chapitres 10 à 12 et du projet final comportent également des liens et des dates ou versions disponibles. Revalider les sources dynamiques et le droit applicable juste avant publication.
 
 ## Préparation technique et présentation
 
@@ -60,26 +60,25 @@ La structure Markdown des chapitres 1 à 9 a été normalisée, leurs tableaux c
 
 Chaque chapitre possède une carte mentale intégrée. Les cartes des chapitres 10 à 12 sont au format SVG et leurs libellés centraux ont été ajustés pour rester dans le cercle.
 
-Le format visé est le broché 6 × 9 pouces, avec un objectif de 350 pages minimum. La pagination n’est pas confirmée. Les douze chapitres rédigés représentent environ 27 800 mots avant le projet final et la mise en page. Cette longueur laisse un risque important de ne pas atteindre l’objectif de pages ; il faudra réaliser une maquette réelle et décider s’il faut étoffer le contenu pédagogique plutôt que se fier au seul nombre de chapitres.
+Le format visé est le broché 6 × 9 pouces, avec un objectif de 350 pages minimum. La pagination n’est pas confirmée. Les douze chapitres représentent environ 27 800 mots et le projet final environ 3 200 mots, soit un total voisin de 31 000 mots avant les autres éléments éditoriaux et la mise en page. La pagination au format 6 × 9 pouces n’est pas confirmée ; une maquette réelle est nécessaire pour mesurer l’écart avec l’objectif de 350 pages.
 
 ## Points restant à traiter avant publication
 
-1. Rédiger le projet final complet en reliant les douze chapitres au cas d’étude.
-2. Faire une relecture globale après intégration du projet, notamment des répétitions et de la terminologie.
-3. Harmoniser toutes les références et refaire une vérification de fraîcheur des pages officielles.
-4. Produire une maquette 6 × 9 pouces et mesurer la pagination réelle par rapport à l’objectif de 350 pages.
-5. Effectuer la vérification finale du rendu des tableaux, images et liens dans les fichiers de publication.
+1. Faire une relecture globale du manuscrit et du projet final, notamment des répétitions, de la terminologie et des renvois.
+2. Revalider les sources dynamiques et le cadre réglementaire juste avant publication.
+3. Produire une maquette 6 × 9 pouces et mesurer la pagination réelle par rapport à l’objectif de 350 pages.
+4. Vérifier le rendu des tableaux, cartes mentales, schémas, liens et corrigés dans les fichiers de publication.
 
 ## Décision de contrôle
 
-**Les chapitres 1 à 12 constituent un manuscrit de travail cohérent et sourcé pour le volume 1.** Le contrôle des chapitres est terminé. Le volume ne peut pas encore être considéré comme prêt à publier tant que le projet final, la relecture complète, la vérification des références et la maquette de pagination ne sont pas terminés.
+**Les chapitres 1 à 12 et le projet final constituent un manuscrit de travail cohérent et sourcé pour le volume 1.** Les contrôles de contenu et l’harmonisation bibliographique sont effectués. Le volume ne peut pas encore être considéré comme prêt à publier tant que la relecture transversale et la maquette de pagination et de rendu ne sont pas terminées.
 
 
 ## Mise à jour — Projet final rédigé le 30 novembre 2026
 
 Le projet final « Atelier Martin » est maintenant ajouté dans le manuscrit et relié à la table des matières. Il regroupe inventaire, cartographie de dépendances, rôles, analyse qualitative, architecture cible, feuille de route, contrôle documentaire et corrigé indicatif. Les données du cas sont explicitement fictives et les informations manquantes restent signalées comme points à vérifier.
 
-Le contrôle final des chapitres 1 à 12 reste valide pour son périmètre. Le projet final lui-même devra faire l’objet d’une vérification de sources, de cohérence avec les chapitres et de rendu avant la relecture complète et la maquette de pagination.
+Le contrôle final des chapitres 1 à 12 reste valide pour son périmètre. Le projet final a depuis été contrôlé dans une revue distincte ; voir `audit-projet-final-atelier-martin-2026-11-30.md`. La cohérence transversale et le rendu final restent à vérifier dans la maquette.
 
 
 ## Mise à jour — Projet final contrôlé le 30 novembre 2026
