@@ -1,6 +1,8 @@
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
+
 # Chapitre 7 — Apprécier la criticité et les risques
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - partir d’une activité métier pour décrire un événement redouté ;
@@ -9,7 +11,7 @@
 - exprimer les incertitudes sans fabriquer de probabilité ou de score ;
 - comprendre la différence entre une première appréciation qualitative et une analyse formelle telle qu’EBIOS Risk Manager.
 
-### 7.1 Partir de l’activité, pas de la menace
+## 7.1 Partir de l’activité, pas de la menace
 
 Après l’inventaire et la cartographie, nous savons mieux quelles activités dépendent de quels services numériques. La prochaine question est : quelles conséquences l’entreprise subirait-elle si un de ces services ne fonctionnait plus, si des informations étaient modifiées ou si elles devenaient accessibles à la mauvaise personne ?
 
@@ -19,7 +21,7 @@ L’ANSSI recommande avec la méthode EBIOS Risk Manager de commencer par cadrer
 
 Dans ce chapitre, nous allons préparer cette réflexion. L’exercice proposé est une appréciation qualitative pédagogique. Il ne constitue pas une analyse complète EBIOS Risk Manager.
 
-### 7.2 Qu’est-ce qu’un événement redouté ?
+## 7.2 Qu’est-ce qu’un événement redouté ?
 
 Un événement redouté décrit ce qui pourrait arriver à une activité, à un service ou à une information et compromettre son fonctionnement ou sa valeur pour l’entreprise.
 
@@ -33,7 +35,7 @@ Un événement redouté n’est pas encore une cause. « Le logiciel métier est
 
 Cette distinction permettra, plus tard, de relier un impact métier à plusieurs causes ou scénarios sans confondre le problème et son origine.
 
-### 7.3 Examiner les impacts de plusieurs points de vue
+## 7.3 Examiner les impacts de plusieurs points de vue
 
 Un même événement peut avoir plusieurs conséquences. Il est utile de les examiner séparément, puis de les discuter avec les personnes qui connaissent l’activité.
 Continuité de l’activité
@@ -68,7 +70,7 @@ Obligations et contrats
 - Une réglementation sectorielle particulière s’applique-t-elle à cette activité ?
 Ces questions doivent être examinées dans le cadre correspondant. La présence d’un incident ne suffit pas à déterminer automatiquement quelle obligation s’applique.
 
-### 7.4 Décrire les impacts avec des faits et des hypothèses visibles
+## 7.4 Décrire les impacts avec des faits et des hypothèses visibles
 
 Une appréciation utile sépare :
 - le fait confirmé : le service est utilisé chaque jour pour planifier les interventions ;
@@ -77,7 +79,7 @@ Une appréciation utile sépare :
 - la conséquence à évaluer : combien d’interventions seraient affectées et pendant combien de temps ?
 Cette séparation évite de transformer une impression en certitude. Elle facilite aussi les échanges entre la direction, les métiers et l’équipe technique.
 
-### 7.5 Évaluer la gravité de manière contextualisée
+## 7.5 Évaluer la gravité de manière contextualisée
 
 La gravité désigne l’importance des conséquences possibles pour l’activité ou les personnes touchées.
 
@@ -95,7 +97,7 @@ Cette échelle n’est pas une échelle officielle ANSSI, CNIL ou EBIOS RM. C’
 
 EBIOS Risk Manager prévoit de définir le cadre de l’étude, les valeurs métier, les événements redoutés et une échelle de gravité adaptée au contexte. Il s’agit d’une méthode structurée, collaborative et composée de cinq ateliers ; notre tableau simplifié ne permet pas de déclarer qu’une analyse EBIOS complète a été réalisée. 
 
-### 7.6 Distinguer gravité et vraisemblance
+## 7.6 Distinguer gravité et vraisemblance
 
 La gravité concerne les conséquences si l’événement se produit.
 
@@ -107,7 +109,7 @@ La CNIL recommande, pour son analyse des risques relative aux données personnel
 
 Dans cet ouvrage, nous n’attribuons pas de probabilité numérique sans méthode et données adaptées. Si les faits manquent, consignez l’incertitude plutôt que de lui donner une fausse précision.
 
-### 7.7 Une première appréciation qualitative pour préparer la décision
+## 7.7 Une première appréciation qualitative pour préparer la décision
 
 Pour une PME qui débute, une première fiche par activité peut servir à rassembler les informations avant de choisir une méthode plus formelle.
 | Élément | Question de travail |
@@ -124,7 +126,7 @@ Pour une PME qui débute, une première fiche par activité peut servir à rasse
 
 Cette fiche est un outil éditorial d’aide à la discussion, non une méthode normative. Elle ne doit pas recevoir un score calculé à partir de valeurs inventées.
 
-### 7.8 Quand envisager une analyse formelle ?
+## 7.8 Quand envisager une analyse formelle ?
 
 Une réflexion qualitative peut aider à repérer les activités sensibles et les informations manquantes. Une analyse plus formelle peut être nécessaire lorsque :
 - l’entreprise doit arbitrer des mesures de sécurité importantes ;
@@ -137,7 +139,7 @@ L’ANSSI présente EBIOS Risk Manager comme sa méthode de référence pour app
 
 Une petite entreprise peut être concernée par l’analyse des risques sans devoir appliquer mécaniquement les cinq ateliers dans leur intégralité à chaque question. Le choix du niveau d’étude doit être adapté à l’objectif, aux enjeux, aux compétences disponibles et aux obligations applicables. Si l’entreprise affirme avoir réalisé une analyse EBIOS RM, elle doit suivre la méthode et ses livrables, pas seulement reprendre quelques mots de vocabulaire.
 
-### 7.9 Le rôle de la direction et des métiers
+## 7.9 Le rôle de la direction et des métiers
 
 L’analyse ne peut pas reposer uniquement sur l’informaticien. Celui-ci connaît les composants et les configurations, mais les personnes qui réalisent le travail quotidien connaissent les conséquences opérationnelles.
 
@@ -148,7 +150,7 @@ Pour décrire un événement redouté, il peut être nécessaire de réunir :
 - selon le sujet, un interlocuteur juridique ou chargé de la protection des données.
 L’ANSSI inclut la direction, les métiers et les responsables informatiques parmi les participants types des ateliers EBIOS RM. L’objectif est de construire une compréhension partagée des risques et des choix de traitement. 
 
-### 7.10 Exemple pédagogique : indisponibilité du logiciel de gestion
+## 7.10 Exemple pédagogique : indisponibilité du logiciel de gestion
 
 Reprenons l’exemple fictif d’Atelier Martin. Le logiciel de gestion contient les plannings et les dossiers d’intervention. Les techniciens le consultent avant leurs déplacements.
 Activité concernée
@@ -172,7 +174,7 @@ Informations confirmées ou à vérifier
 
 À ce stade, nous ne déclarons pas que le risque est « élevé » ou « faible ». Il manque des informations sur la durée d’interruption, les solutions de secours, les engagements du fournisseur et l’impact réel sur les clients.
 
-### 7.11 Exercice — Décrire un événement redouté
+## 7.11 Exercice — Décrire un événement redouté
 
 Choisissez une activité de votre entreprise ou utilisez l’exemple fictif du logiciel de gestion.
 | Élément | Réponse |
@@ -190,7 +192,7 @@ Choisissez une activité de votre entreprise ou utilisez l’exemple fictif du l
 
 Ensuite, discutez de la gravité à l’aide d’une échelle descriptive définie pour votre contexte. N’attribuez pas de pourcentage de probabilité si vous ne disposez ni d’une méthode ni de données pertinentes.
 
-### 7.12 Résumé du chapitre
+## 7.12 Résumé du chapitre
 
 - Évaluer les risques selon les conséquences commence par comprendre l’activité métier.
 - Un événement redouté décrit ce qui pourrait arriver à l’activité ou aux informations ; il ne décrit pas nécessairement sa cause.
@@ -201,7 +203,7 @@ Ensuite, discutez de la gravité à l’aide d’une échelle descriptive défin
 - EBIOS Risk Manager est la méthode de référence publiée par l’ANSSI pour apprécier et traiter les risques numériques.
 - Les personnes métier et la direction doivent participer aux décisions, avec l’appui technique de l’informatique ou du prestataire.
 
-### Vérification des acquis
+## Vérification des acquis
 
 1. Quelle différence y a-t-il entre un événement redouté et sa cause technique ?
 2. Pourquoi faut-il distinguer la gravité de la vraisemblance ?
@@ -210,7 +212,7 @@ Ensuite, discutez de la gravité à l’aide d’une échelle descriptive défin
 5. Pourquoi les responsables métier doivent-ils participer à l’analyse ?
 6. Que faut-il faire lorsque des informations nécessaires à l’évaluation manquent ?
 
-### Réponses attendues
+## Réponses attendues
 
 1. L’événement redouté décrit l’effet sur l’activité ou les informations ; la cause explique comment cet effet pourrait se produire.
 2. Parce qu’un scénario peut avoir des conséquences graves sans être estimé très vraisemblable, et inversement.
@@ -219,13 +221,13 @@ Ensuite, discutez de la gravité à l’aide d’une échelle descriptive défin
 5. Ils connaissent les effets réels d’une interruption sur le travail, les clients et les services fournis.
 6. Les consigner comme inconnues et identifier qui peut les vérifier avant de prendre une décision.
 
-### Sources du chapitre
+## Sources du chapitre
 
 - ANSSI, La méthode EBIOS Risk Manager.
 - ANSSI / MesServicesCyber, EBIOS Risk Manager : méthode, ateliers et formations.
 - ANSSI / MesServicesCyber, Référentiel Cyber France (ReCyF), notamment l’approche par les risques pour les entités concernées.
 - CNIL, Sécurité : analyse de risques, dans le cadre des traitements de données personnelles.
 
-### Carte mentale — Chapitre 7
+## Carte mentale — Chapitre 7
 
 ![Carte mentale du chapitre 7](mindmaps/chapter-07-evaluation-risques.png)
