@@ -252,8 +252,8 @@ Si deux propositions diffèrent, comparez leurs hypothèses, preuves, conséquen
 
 - ANSSI, [Guide de cybersécurité pour les TPE-PME](https://messervices.cyber.gouv.fr/documents-guides/20241212_np_anssi_guide_tpe-pme_v2.pdf), version 2.5, novembre 2024.
 - ANSSI, [Cartographie du système d’information — guide d’élaboration en cinq étapes](https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf), publié le 21 novembre 2018.
-- ANSSI, [Cyberdépart : diagnostic pour les organisations éligibles](https://messervices.cyber.gouv.fr/cyberdepart).
+- ANSSI, [Cyberdépart : diagnostic pour les organisations éligibles](https://messervices.cyber.gouv.fr/cyberdepart), consulté le 30 novembre 2026.
 - Cybermalveillance.gouv.fr, [Comment piloter sa cybersécurité ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), mise à jour le 5 octobre 2026.
-- CNIL, [Guide de la sécurité des données personnelles](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles).
+- CNIL, [Guide de la sécurité des données personnelles](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles), édition 2024.
 
 Les références servent de points de départ documentaires. Vérifiez leur version, leur statut, leur champ d’application et leur actualité avant publication ou transposition à une entreprise réelle.
