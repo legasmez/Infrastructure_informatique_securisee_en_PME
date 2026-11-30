@@ -1,5 +1,8 @@
 # Volume 1 — Évaluer et concevoir une infrastructure sécurisée
 
+- [Plan pédagogique détaillé du volume](Volume1/PLAN-DETAILLE.md)
+- [Plan directeur de la collection](COLLECTION-PLAN-DIRECTEUR.md)
+
 Les chapitres sont ajoutés au dépôt un par un, avec leur carte mentale radiale.
 
 ## Chapitre 1 — L’infrastructure au service de l’activité
@@ -42,11 +45,11 @@ Les chapitres sont ajoutés au dépôt un par un, avec leur carte mentale radial
 
 À rédiger.
 
-## Chapitre 11 — Construire une feuille de route de sécurisation
+## Chapitre 11 — Construire et piloter une feuille de route
 
 À rédiger.
 
-## Chapitre 12 — Vérifier les bases : mises à jour, comptes, sauvegardes et accès
+## Chapitre 12 — Faire un premier contrôle des mesures de base
 
 À rédiger.
 
