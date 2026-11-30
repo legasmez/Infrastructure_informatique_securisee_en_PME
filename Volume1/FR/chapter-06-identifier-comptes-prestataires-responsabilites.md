@@ -259,12 +259,12 @@ Ensuite, choisissez trois actions — par exemple créer un compte, modifier un 
 
 ## Sources du chapitre
 
-- ANSSI / MesServicesCyber, Fiches pratiques ReCyF, notamment gestion des identités et accès distants.
-- ANSSI / MesServicesCyber, Référentiel Cyber France (ReCyF), version de travail ; gouvernance, responsabilités et gestion des comptes pour les entités concernées.
-- CNIL, Sécurité : gérer les habilitations.
-- CNIL, Sécurité : authentifier les utilisateurs.
-- CNIL, Sécurité : gérer la sous-traitance et Responsable du traitement, sous-traitants : comment bien identifier son rôle ?
+- CNIL, **Sécurité : gérer les habilitations**, fiche du 13 mars 2024, [fiche officielle](https://www.cnil.fr/fr/securite-gerer-les-habilitations).
+- CNIL, **Sécurité : authentifier les utilisateurs**, fiche du 14 mars 2024, [fiche officielle](https://www.cnil.fr/fr/securite-authentifier-les-utilisateurs).
+- CNIL, **Sécurité : gérer la sous-traitance**, [fiche officielle](https://www.cnil.fr/fr/securite-gerer-la-sous-traitance). Ces recommandations s’inscrivent dans la protection des données personnelles et ne déterminent pas à elles seules toutes les responsabilités contractuelles ou légales d’un prestataire informatique.
+- ANSSI, **Référentiel Cyber France (ReCyF), version 2.5 du 17 mars 2026**, [document de travail](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf), repère de gouvernance pour les entités relevant de son champ. Le tableau de responsabilités du chapitre est un outil pédagogique, non un modèle obligatoire.
 
+Pages et documents consultés le 30 novembre 2026 ; vérifier le cadre juridique et contractuel propre à chaque situation.
 ## Carte mentale — Chapitre 6
 
 ![Carte mentale du chapitre 6](mindmaps/chapter-06-comptes-responsabilites.png)
