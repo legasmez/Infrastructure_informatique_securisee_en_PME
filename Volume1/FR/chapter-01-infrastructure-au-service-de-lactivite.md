@@ -181,10 +181,11 @@ Réponses attendues :
 
 ## Sources du chapitre
 
-- ANSSI, Référentiel Cyber France (ReCyF), version de travail et état de publication à vérifier avant chaque édition ; objectifs portant sur le recensement des systèmes d’information et la gouvernance.
-- Cybermalveillance.gouv.fr, Comment piloter sa cybersécurité ?, mise à jour du 5 octobre 2026.
-- CNIL, Guide de la sécurité des données personnelles, édition 2024.
+- ANSSI, **Guide de cybersécurité pour les TPE-PME**, question 1, « Connaissez-vous bien votre parc informatique et vos actifs métier ? », version 2.5 (décembre 2024), [PDF officiel](https://messervices.cyber.gouv.fr/documents-guides/20241212_np_anssi_guide_tpe-pme_v2.pdf). Source pratique pour l’inventaire ; les exemples du chapitre restent pédagogiques.
+- Cybermalveillance.gouv.fr, **Comment piloter sa cybersécurité ?**, [guide pour les dirigeants](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants). Repère pour relier l’état des lieux aux actions de sécurité.
+- ANSSI, **Référentiel Cyber France (ReCyF), version 2.5 du 17 mars 2026**, [document de travail](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf). Référence de contexte pour le recensement et la maîtrise du SI ; ce document de travail lié à NIS2 n’est pas présenté comme une obligation générale applicable à toutes les PME.
 
+Pages et documents consultés le 30 novembre 2026. Vérifier à nouveau leur version, leur statut et le droit applicable avant publication.
 ## Carte mentale — Chapitre 1
 
 ![Carte mentale du chapitre 1](mindmaps/chapter-01-infrastructure-pme.png)
