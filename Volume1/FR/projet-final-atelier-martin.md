@@ -68,7 +68,7 @@ Choisissez trois activités : planifier une intervention, communiquer avec un cl
 | Activité | Service numérique | Données utilisées | Dépendances connues | Informations à vérifier |
 | --- | --- | --- | --- | --- |
 | Planifier une intervention | Logiciel de gestion hébergé | Clients, planning, compte rendu | Connexion Internet, fournisseur, comptes salariés | Procédure hors ligne, disponibilité contractuelle |
-| Communiquer avec un client | Messagerie hébergée | Messages ; pièces jointes éventuelles | Comptes, accès Internet, fournisseur de messagerie | MFA, comptes partagés, procédure de récupération |
+| Communiquer avec un client | Messagerie hébergée | Messages ; pièces jointes éventuelles | Comptes, accès Internet, fournisseur de messagerie | authentification multifacteur (MFA), comptes partagés, procédure de récupération |
 | Consulter un dossier technique | Serveur de fichiers local | Documents d’intervention | Poste, réseau local, serveur, sauvegarde | Droits, emplacement des copies, restauration |
 
 Cette table est une première représentation pédagogique. Elle ne constitue pas un inventaire exhaustif ni une validation des contrats ou configurations.
@@ -97,11 +97,11 @@ Le schéma ci-dessous décrit des **dépendances à confirmer**. Il ne représen
 
 ```mermaid
 flowchart TB
-  Clients["Clients et interventions"] --> App["Logiciel de gestion hébergé"]
+  Activites["Planification des interventions"] --> App["Logiciel de gestion hébergé"]
   Employes["Salariés"] --> App
   Employes --> Mail["Messagerie hébergée"]
   Employes --> Fichiers["Serveur de fichiers local"]
-  Fichiers --> Sauvegardes["Sauvegardes à vérifier"]
+  Fichiers -. "Périmètre à confirmer" .-> Sauvegardes["Sauvegardes à vérifier"]
   Prestataire["Prestataire informatique"] -. "Accès et périmètre à confirmer" .-> Admin["Administration des systèmes"]
   Visiteurs["Visiteurs"] --> Invite["Wi-Fi visiteurs"]
   Invite -. "Sortie Internet à confirmer" .-> Internet["Accès Internet"]
@@ -141,7 +141,7 @@ N’attribuez pas de probabilité ou de note chiffrée. Décrivez les conséquen
 | Compte à privilèges compromis ou utilisé à tort | Modification de paramètres ou accès étendu aux services | Des comptes à droits étendus existent | Nombre de comptes, authentification, journalisation, usage |
 | Fichiers perdus ou serveur indisponible | Dossiers d’intervention inaccessibles | Un serveur local est utilisé | Périmètre de sauvegarde, copies disponibles, restauration |
 | Compte prestataire devenu inutile toujours actif | Accès non nécessaire à un système de l’entreprise | Un prestataire intervient | Liste des comptes, date de fin, validation du besoin |
-| Système non maintenu ou vulnérable | Panne ou compromission pouvant affecter un service | Versions inconnues | Inventaire logiciel, support éditeur, processus de mise à jour |
+| Compromission d’un système essentiel par une vulnérabilité non corrigée ou un défaut de support | Interruption ou altération d’un service utilisé par l’entreprise | Versions inconnues | Inventaire logiciel, support éditeur, processus de mise à jour |
 
 Pour chaque événement, l’exercice de risque doit laisser visibles les hypothèses. Par exemple, ne concluez pas que la perte du serveur bloque toute l’activité avant d’avoir vérifié quelles données sont réellement stockées ailleurs et si elles sont exploitables.
 
@@ -169,7 +169,7 @@ Avant d’appliquer une règle technique, demandez au responsable du service ou 
 
 ## 8. Livrable G — Construire une feuille de route
 
-Les horizons ci-dessous décrivent un exemple d’ordre de travail. Ils ne fixent pas des délais réglementaires ni des échéances universelles. La direction doit confirmer le calendrier, le budget et les interruptions acceptables.
+La séquence A1 à A8 propose un ordre de travail pour ce cas : collecte initiale, vérifications, décisions ou changements après validation, puis mise à jour documentaire. Certaines tâches peuvent être menées en parallèle si leurs prérequis sont réunis. Cette séquence ne fixe ni délai réglementaire ni échéance universelle ; la direction confirme le calendrier, le budget et les interruptions acceptables.
 
 | ID | Action proposée | Dépendance | Responsable à désigner | Preuve attendue |
 | --- | --- | --- | --- | --- |
@@ -248,10 +248,10 @@ Si deux propositions diffèrent, comparez leurs hypothèses, preuves, conséquen
 
 ## Sources et repères
 
-- ANSSI, [Guide de cybersécurité pour les TPE-PME](https://messervices.cyber.gouv.fr/documents-guides/20241212_np_anssi_guide_tpe-pme_v2.pdf).
-- ANSSI, [Cartographie du système d’information — guide d’élaboration en cinq étapes](https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf).
+- ANSSI, [Guide de cybersécurité pour les TPE-PME](https://messervices.cyber.gouv.fr/documents-guides/20241212_np_anssi_guide_tpe-pme_v2.pdf), version 2.5, novembre 2024.
+- ANSSI, [Cartographie du système d’information — guide d’élaboration en cinq étapes](https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf), publié le 21 novembre 2018.
 - ANSSI, [Cyberdépart : diagnostic pour les organisations éligibles](https://messervices.cyber.gouv.fr/cyberdepart).
-- Cybermalveillance.gouv.fr, [Comment piloter sa cybersécurité ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants).
+- Cybermalveillance.gouv.fr, [Comment piloter sa cybersécurité ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), mise à jour le 5 octobre 2026.
 - CNIL, [Guide de la sécurité des données personnelles](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles).
 
 Les références servent de points de départ documentaires. Vérifiez leur version, leur statut, leur champ d’application et leur actualité avant publication ou transposition à une entreprise réelle.
