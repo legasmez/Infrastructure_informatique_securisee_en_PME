@@ -189,10 +189,11 @@ L’exercice porte sur la collecte et l’analyse documentaire. N’effectuez pa
 ## Sources et repères
 
 - ANSSI, [Diagnostic Cyberdépart](https://messervices.cyber.gouv.fr/cyberdepart) ; parcours de première évaluation pour les TPE-PME éligibles.
-- ANSSI, [Référentiel de mesures Cyber](https://monservicesecurise.cyber.gouv.fr/referentiel-mesures) ; vérifier la version, le statut et le champ d’application avant toute interprétation normative.
+- ANSSI, [ReCyF v2.5, document de travail du 17 mars 2026](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf) ; vérifier le statut et le champ d’application avant d’en tirer une obligation.
 - CNIL, [Sécurité : authentifier les utilisateurs](https://www.cnil.fr/fr/securite-authentifier-les-utilisateurs).
 - CNIL, [Sécurité : sauvegarder](https://www.cnil.fr/fr/securite-sauvegarder).
-- Cybermalveillance.gouv.fr, [Pourquoi et comment bien gérer ses mises à jour ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/mises-a-jour).
+- CNIL, [Guide de la sécurité des données personnelles, édition 2024](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles).
+- ANSSI, [Parcours Cyberdépart : 12 mesures](https://messervices.cyber.gouv.fr/parcours-cyberdepart).
 
 ## Carte mentale — Chapitre 12
 
