@@ -1,6 +1,8 @@
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
+
 # Chapitre 8 — Prioriser avec des moyens limités
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - transformer les risques recensés en actions concrètes ;
@@ -9,7 +11,7 @@
 - attribuer chaque action à une personne et suivre son résultat ;
 - présenter à la direction les risques qui nécessitent une décision.
 
-### 8.1 Pourquoi faut-il prioriser ?
+## 8.1 Pourquoi faut-il prioriser ?
 
 Une PME ne peut généralement pas traiter toutes ses faiblesses en même temps. Le budget est limité, l’équipe informatique est souvent réduite et certaines actions nécessitent l’intervention d’un prestataire. La question n’est donc pas seulement : « Que faudrait-il améliorer ? », mais aussi : « Que faut-il traiter en premier pour réduire les risques qui menacent le plus l’activité ? »
 
@@ -19,7 +21,7 @@ Cybermalveillance.gouv.fr recommande de prioriser les actions en tenant compte n
 
 Prioriser ne signifie pas ignorer les autres risques. Cela signifie organiser leur traitement dans un ordre compréhensible, avec un responsable, une échéance et une justification.
 
-### 8.2 Repartir des risques documentés
+## 8.2 Repartir des risques documentés
 
 Une action doit répondre à un problème identifié. Avant de la planifier, reliez-la à un risque et à une conséquence pour l’entreprise.
 
@@ -34,39 +36,39 @@ Ces exemples ne remplacent pas l’analyse propre à l’entreprise. Une même m
 
 Évitez aussi de traiter toutes les actions comme si elles avaient le même statut. Une exigence réglementaire qui s’applique à l’entreprise doit être identifiée séparément d’une recommandation de sécurité ou d’une amélioration issue de l’analyse de risques. L’applicabilité dépend du contexte, des activités et des données traitées.
 
-### 8.3 Examiner plusieurs critères
+## 8.3 Examiner plusieurs critères
 
 Pour comparer des actions, examinez ensemble plusieurs éléments. Aucun critère isolé ne suffit.
 
-#### Conséquences pour l’activité
+### Conséquences pour l’activité
 
 Demandez ce qui pourrait être interrompu, perdu ou rendu indisponible si le risque se réalise : ventes, production, paie, facturation, service client, accès aux données ou obligations contractuelles.
 
 Plus les conséquences sont fortes et difficiles à compenser, plus le risque mérite une attention rapide.
 
-#### Vraisemblance et exposition
+### Vraisemblance et exposition
 
 Tenez compte des éléments connus : exposition à Internet, nombre de comptes concernés, accès à privilèges, historique d’incidents, protections manquantes et dépendance à un prestataire.
 
 Ne présentez pas une estimation incertaine comme une certitude. Si l’entreprise manque d’informations, l’action prioritaire peut être de faire vérifier la situation ou de collecter les données manquantes.
 
-#### Efficacité attendue
+### Efficacité attendue
 
 Formulez le résultat recherché. « Améliorer la sécurité » est trop vague. « Activer une authentification renforcée pour les comptes d’administration » décrit une mesure vérifiable.
 
 Vérifiez aussi que l’action réduit effectivement le risque considéré. Une mesure facile à mettre en place n’est pas nécessairement celle qui apporte le plus de protection.
 
-#### Dépendances
+### Dépendances
 
 Certaines actions ne peuvent commencer qu’après d’autres travaux : inventorier les comptes avant de les supprimer, tester la compatibilité avant une mise à jour importante, ou identifier les services concernés avant de modifier une règle réseau.
 
 Repérez ces dépendances pour éviter de planifier une action à une date irréaliste.
 
-#### Moyens nécessaires
+### Moyens nécessaires
 
 Évaluez ce que l’action demande en budget, en temps, en compétences et en disponibilité des équipes. Distinguez les coûts connus des estimations à confirmer. Si un devis ou une expertise est nécessaire, inscrivez-le comme une étape du plan.
 
-### 8.4 Utiliser des horizons de traitement
+## 8.4 Utiliser des horizons de traitement
 
 L’organisation proposée ici est un outil pédagogique, et non une classification officielle. Elle aide à rendre le plan lisible et doit être adaptée à la situation de la PME.
 | Horizon de travail | Type de situation | Exemple de décision |
@@ -78,7 +80,7 @@ L’organisation proposée ici est un outil pédagogique, et non une classificat
 
 Une mesure coûteuse ne doit pas être automatiquement repoussée si le risque qu’elle traite menace un service indispensable. Dans ce cas, la PME peut rechercher une réduction temporaire du risque, un accompagnement externe ou une décision explicite de la direction.
 
-### 8.5 Commencer par les mesures de base sans en faire une checklist universelle
+## 8.5 Commencer par les mesures de base sans en faire une checklist universelle
 
 L’ANSSI met en avant des mesures préventives prioritaires telles que le renforcement de l’authentification, l’amélioration de la surveillance de sécurité, la sauvegarde hors ligne des données et applications critiques, l’identification des services numériques critiques et la préparation à la gestion de crise. MesServicesCyber
 
@@ -86,7 +88,7 @@ Ces mesures constituent des points de départ utiles. Elles ne signifient pas qu
 
 Le parcours Cyberdépart de l’ANSSI propose également des actions destinées aux structures qui ne disposent pas nécessairement d’une équipe spécialisée. Il peut aider une PME à commencer, tout en laissant place à une analyse plus adaptée à ses risques et à ses obligations. MesServicesCyber
 
-### 8.6 Attribuer chaque action
+## 8.6 Attribuer chaque action
 
 Une action sans responsable risque de rester une intention. Pour chaque ligne du plan, identifiez :
 - un pilote, chargé de faire avancer l’action et de rendre compte ;
@@ -96,7 +98,7 @@ Dans une petite entreprise, une même personne peut remplir plusieurs rôles. Il
 
 Le responsable de l’action ne doit pas être supposé pouvoir engager seul l’entreprise. Si la mesure implique un coût, une interruption de service ou une acceptation temporaire du risque, la décision doit être prise au niveau approprié.
 
-### 8.7 Définir une échéance et une preuve de résultat
+## 8.7 Définir une échéance et une preuve de résultat
 
 Une échéance doit être réaliste et compréhensible. « Dès que possible » ne permet pas de suivre le travail. Utilisez une date ou une période, et indiquez ce qui pourrait la faire évoluer.
 
@@ -104,7 +106,7 @@ Définissez également la preuve qui montrera que l’action est terminée. Selo
 
 Une action n’est pas achevée simplement parce qu’un achat a été effectué ou qu’une option a été activée. Il faut vérifier que la mesure fonctionne comme prévu.
 
-### 8.8 Construire un registre de suivi
+## 8.8 Construire un registre de suivi
 
 Le tableau suivant est un modèle de travail pédagogique, pas un formulaire officiel. Il peut être simplifié pour une petite équipe.
 | Champ | Question à renseigner |
@@ -125,7 +127,7 @@ Le tableau suivant est un modèle de travail pédagogique, pas un formulaire off
 
 Les estimations financières doivent être identifiées comme telles tant qu’elles ne sont pas confirmées. Il vaut mieux noter « devis à obtenir » que d’inscrire un montant inventé.
 
-### 8.9 Exemple fictif : Atelier Martin
+## 8.9 Exemple fictif : Atelier Martin
 
 Atelier Martin est une PME fictive de vingt salariés. Son activité dépend d’un logiciel de gestion, de la messagerie, des postes de travail et des données de production. L’entreprise dispose de peu de temps informatique interne.
 
@@ -138,7 +140,7 @@ La direction ne commence pas par acheter plusieurs outils sans vérifier les bes
 4. Chiffrer les améliorations restantes : demander des propositions adaptées aux besoins confirmés, puis arbitrer selon le risque réduit et les moyens disponibles.
 Ce scénario illustre une façon de séquencer les décisions. Il ne fixe ni budget, ni délai universel : ceux-ci doivent être établis à partir de la situation réelle de l’entreprise.
 
-### 8.10 Faire remonter les décisions qui dépassent l’équipe technique
+## 8.10 Faire remonter les décisions qui dépassent l’équipe technique
 
 Certaines mesures ne peuvent pas être décidées uniquement par la personne chargée de l’informatique. C’est le cas lorsqu’il faut accepter temporairement un risque, arrêter un service, engager une dépense importante ou modifier une organisation métier.
 
@@ -152,7 +154,7 @@ La fiche de décision devrait exposer clairement :
 - la personne habilitée à décider.
 Si la direction accepte de différer une action, consignez la décision, sa justification et la date de réexamen. Une acceptation temporaire n’est pas une suppression du risque.
 
-### 8.11 Réexaminer le plan
+## 8.11 Réexaminer le plan
 
 Le plan doit évoluer lorsque l’entreprise change : nouveau logiciel, déménagement, arrivée d’un prestataire, modification des données traitées, incident ou évolution des obligations applicables.
 
@@ -165,7 +167,7 @@ Le plan doit évoluer lorsque l’entreprise change : nouveau logiciel, déména
 - si l’échéance ou les ressources doivent être revues.
 La CNIL recommande, dans le cadre de la sécurité des traitements de données personnelles, de piloter et superviser le plan de sécurité et d’allouer les ressources nécessaires. Ces recommandations concernent la protection des données personnelles ; elles ne constituent pas à elles seules un calendrier universel de revue pour toute l’infrastructure. CNIL
 
-### À retenir
+## À retenir
 
 - Reliez chaque action à un risque et à une conséquence métier.
 - Comparez les conséquences, l’efficacité attendue, les dépendances et les moyens nécessaires.
@@ -174,7 +176,7 @@ La CNIL recommande, dans le cadre de la sécurité des traitements de données p
 - Faites décider la direction lorsqu’un arbitrage ou une acceptation de risque est nécessaire.
 - Réexaminez le plan lorsque le contexte change.
 
-### Exercice — Prioriser trois actions
+## Exercice — Prioriser trois actions
 
 Reprenez trois risques de l’exercice du chapitre 7. Pour chacun, renseignez :
 1. le service ou l’actif concerné ;
@@ -188,7 +190,7 @@ Reprenez trois risques de l’exercice du chapitre 7. Pour chacun, renseignez :
 9. le risque restant si l’action est différée.
 Classez ensuite les actions par horizon de traitement. Justifiez l’ordre retenu en quelques phrases. Si deux actions semblent équivalentes, indiquez quelle information permettrait de trancher.
 
-### Questions de compréhension
+## Questions de compréhension
 
 1. Pourquoi le coût ne suffit-il pas à déterminer la priorité d’une action ?
 2. Quelle différence faites-vous entre une action « à instruire » et une action « planifiée » ?
@@ -196,7 +198,7 @@ Classez ensuite les actions par horizon de traitement. Justifiez l’ordre reten
 4. Qui doit décider si l’entreprise accepte temporairement un risque important ?
 5. Pourquoi les mesures de base de l’ANSSI ne remplacent-elles pas l’analyse de la PME ?
 
-### Réponses attendues
+## Réponses attendues
 
 1. Le coût ne suffit pas : il faut aussi considérer les conséquences métier, l’exposition, l’efficacité attendue, les dépendances, les ressources et les obligations applicables.
 2. « À instruire » signifie que des informations manquent encore pour choisir ou définir l’action. « Planifiée » signifie que l’action est définie, attribuée et programmée, même si elle n’a pas encore commencé.
@@ -204,13 +206,13 @@ Classez ensuite les actions par horizon de traitement. Justifiez l’ordre reten
 4. La direction ou la personne disposant de la délégation et de l’autorité nécessaires doit décider, après avoir reçu une description des conséquences, options et risques restants.
 5. Les mesures de base donnent des points de départ ; elles ne démontrent pas à elles seules que les risques propres à l’entreprise sont maîtrisés. Il faut les adapter, les vérifier et les maintenir.
 
-### Sources et repères
+## Sources et repères
 
 - ANSSI, Mesures Cyber Préventives Prioritaires. MesServicesCyber
 - ANSSI, Parcours Cyberdépart. MesServicesCyber
 - Cybermalveillance.gouv.fr, Comment piloter sa cybersécurité ? Assistance aux victimes de cybermalveillance
 - CNIL, recommandations relatives au pilotage de la sécurité des traitements de données
 
-### Carte mentale — Chapitre 8
+## Carte mentale — Chapitre 8
 
 ![Carte mentale du chapitre 8](mindmaps/chapter-08-prioriser-actions.png)
