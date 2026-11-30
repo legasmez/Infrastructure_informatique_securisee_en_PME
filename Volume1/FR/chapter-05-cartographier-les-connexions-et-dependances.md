@@ -273,10 +273,11 @@ Tableau d’accompagnement
 
 ## Sources du chapitre
 
-- ANSSI / MesServicesCyber, Cartographie du système d’information, guide d’élaboration en cinq étapes.
-- ANSSI, Guide de gestion de crise cyber, recommandations sur l’identification des systèmes, services et interdépendances nécessaires à la compréhension d’un incident.
-- ANSSI / MesServicesCyber, Référentiel Cyber France (ReCyF), version de travail ; cartographie des systèmes et de l’écosystème pour les entités concernées.
+- ANSSI, **Cartographie du système d’information — Guide d’élaboration en cinq étapes**, page de présentation publiée le 21 novembre 2018, [guide et PDF officiel](https://messervices.cyber.gouv.fr/guides/cartographie-du-systeme-dinformation). Le document vise d’abord les OIV mais indique que sa démarche peut être utile à toute organisation ; le chapitre en adapte les principes à un exercice simplifié de PME.
+- ANSSI, **Architecture sécurisée de SI**, version 1.0 (août 2025), [document officiel](https://messervices.cyber.gouv.fr/documents-guides/anssi_essentiels_architecture_securisee_v1.0.pdf), pour les thèmes d’inventaire, de cartographie et de documentation de l’architecture.
+- ANSSI, **Référentiel Cyber France (ReCyF), version 2.5 du 17 mars 2026**, [document de travail](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf). Son statut et son champ lié à NIS2 doivent être explicités ; il n’est pas présenté comme une obligation générale pour toutes les PME.
 
+Documents consultés le 30 novembre 2026. Les vues et symboles proposés dans le chapitre sont des supports pédagogiques, non des conventions officielles.
 ## Carte mentale — Chapitre 5
 
 ![Carte mentale du chapitre 5](mindmaps/chapter-05-cartographie-connexions.png)
