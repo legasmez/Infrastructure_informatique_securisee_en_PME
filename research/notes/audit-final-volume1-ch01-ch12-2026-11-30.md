@@ -18,7 +18,7 @@ Aucune erreur technique majeure n’a été relevée dans les affirmations exami
 |---|---|---|
 | 1 — L’infrastructure au service de l’activité | Conforme | L’entrée par l’activité et les dépendances métier prépare correctement les chapitres d’inventaire. |
 | 2 — Menaces, incidents et conséquences métier | Conforme, chiffres à dater | Les notions sont distinguées et les statistiques sont présentées avec prudence. Conserver date, population et limites de l’enquête lorsqu’elles sont évoquées. |
-| 3 — Identifier les actifs et les informations essentiels | Conforme | Le périmètre couvre les données, services, équipements, comptes et dépendances. La distinction avec le registre RGPD est utile. |
+| 3 — Identifier les actifs essentiels et les informations associées | Conforme | Le périmètre couvre les données, services, équipements, comptes et dépendances. La distinction avec le registre RGPD est utile. |
 | 4 — Construire un inventaire maintenable | Conforme | Les champs et les modèles sont présentés comme des aides pratiques, pas comme un formulaire réglementaire obligatoire. |
 | 5 — Cartographier les connexions et dépendances | Conforme | Le chapitre distingue cartographie et inventaire, rend visibles les inconnues et s’appuie sur une démarche ANSSI. |
 | 6 — Définir les rôles et les responsabilités | Conforme | Le contenu traite comptes, prestataires et responsabilités ; le titre a été harmonisé avec le plan détaillé. |
@@ -36,7 +36,7 @@ Aucune erreur technique majeure n’a été relevée dans les affirmations exami
 - Le chapitre 10 transforme ces éléments en dossier documentaire maintenable.
 - Le chapitre 11 transforme les priorités en actions ordonnées, ce qui complète le chapitre 8 sans le remplacer.
 - Le chapitre 12 établit un état de départ pour certaines mesures et renvoie les écarts vers la feuille de route.
-- Le projet final annoncé au plan devra réutiliser ces livrables : inventaire, cartographie, analyse qualitative, architecture cible, plan d’action et preuves d’un premier contrôle.
+- Le projet final Atelier Martin réutilise ces livrables : inventaire, cartographie, analyse qualitative, architecture cible, plan d’action et preuves d’un premier contrôle.
 
 Les répétitions pédagogiques sont globalement justifiées par les renvois et la progression. La relecture finale devra supprimer les rappels devenus redondants après rédaction du projet final et vérifier que les termes récurrents gardent le même sens.
 
