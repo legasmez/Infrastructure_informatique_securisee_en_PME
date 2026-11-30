@@ -177,8 +177,8 @@ Organisez les actions dans un ordre cohérent. Signalez celles qui sont bloquée
 ## Sources et repères
 
 - ANSSI, [Structurer ses mesures de sécurité](https://cyber.gouv.fr/securisation/gestion-de-crise/anticiper-gerer-une-crise-cyber/structurer-ses-mesures-de-securite/).
-- Cybermalveillance.gouv.fr, [Comment piloter sa cybersécurité ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants).
-- ANSSI, [Référentiel de mesures Cyber](https://monservicesecurise.cyber.gouv.fr/referentiel-mesures) ; consulter la version en vigueur et vérifier le champ d’application avant d’en tirer une obligation.
+- Cybermalveillance.gouv.fr, [Comment piloter sa cybersécurité ?](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), mise à jour le 5 octobre 2026.
+- ANSSI, [ReCyF v2.5, document de travail du 17 mars 2026](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf) ; vérifier le statut et le champ d’application avant d’en tirer une obligation.
 
 ## Carte mentale — Chapitre 11
 
