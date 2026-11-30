@@ -223,11 +223,11 @@ Ensuite, discutez de la gravité à l’aide d’une échelle descriptive défin
 
 ## Sources du chapitre
 
-- ANSSI, La méthode EBIOS Risk Manager.
-- ANSSI / MesServicesCyber, EBIOS Risk Manager : méthode, ateliers et formations.
-- ANSSI / MesServicesCyber, Référentiel Cyber France (ReCyF), notamment l’approche par les risques pour les entités concernées.
-- CNIL, Sécurité : analyse de risques, dans le cadre des traitements de données personnelles.
+- ANSSI, **EBIOS Risk Manager**, [présentation de la méthode](https://cyber.gouv.fr/securisation/analyse-des-risques/methode-ebios-rm/). Le chapitre propose un premier atelier qualitatif et ne prétend pas appliquer la méthode complète.
+- ANSSI, **Référentiel Cyber France (ReCyF), version 2.5 du 17 mars 2026**, [document de travail](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf). Cette référence ne constitue pas une méthode universelle de cotation et n’est pas une obligation générale pour toutes les PME.
+- CNIL, **Guide de la sécurité des données personnelles**, édition 2024, [guide officiel](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles). Les exigences d’analyse de risque évoquées à son propos concernent les traitements de données personnelles et leur contexte.
 
+Documents consultés le 30 novembre 2026. Les catégories et exemples d’analyse du chapitre sont des supports pédagogiques, pas une échelle normative.
 ## Carte mentale — Chapitre 7
 
 ![Carte mentale du chapitre 7](mindmaps/chapter-07-evaluation-risques.png)
