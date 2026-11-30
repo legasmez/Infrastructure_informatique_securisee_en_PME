@@ -3,7 +3,7 @@
 - [Plan pédagogique détaillé du volume](Volume1/PLAN-DETAILLE.md)
 - [Plan directeur de la collection](COLLECTION-PLAN-DIRECTEUR.md)
 
-Les chapitres sont ajoutés au dépôt un par un, avec leur carte mentale radiale.
+Les chapitres sont ajoutés au dépôt avec leur carte mentale radiale.
 
 ## Chapitre 1 — L’infrastructure au service de l’activité
 
@@ -13,31 +13,31 @@ Les chapitres sont ajoutés au dépôt un par un, avec leur carte mentale radial
 
 [Lire le chapitre 2](Volume1/FR/chapter-02-menaces-incidents-et-consequences-metier.md)
 
-## Chapitre 3 — Identifier les actifs essentiels
+## Chapitre 3 — Identifier les actifs et les informations essentiels
 
 [Lire le chapitre 3](Volume1/FR/chapter-03-identifier-les-actifs-essentiels.md)
 
-## Chapitre 4 — Réaliser un inventaire exploitable
+## Chapitre 4 — Construire un inventaire maintenable
 
 [Lire le chapitre 4](Volume1/FR/chapter-04-realiser-un-inventaire-exploitable.md)
 
-## Chapitre 5 — Cartographier les connexions et les dépendances
+## Chapitre 5 — Cartographier les connexions et dépendances
 
 [Lire le chapitre 5](Volume1/FR/chapter-05-cartographier-les-connexions-et-dependances.md)
 
-## Chapitre 6 — Identifier les comptes, les prestataires et les responsabilités
+## Chapitre 6 — Définir les rôles et les responsabilités
 
 [Lire le chapitre 6](Volume1/FR/chapter-06-identifier-comptes-prestataires-responsabilites.md)
 
-## Chapitre 7 — Évaluer les risques selon leurs conséquences sur l’activité
+## Chapitre 7 — Apprécier la criticité et les risques
 
 [Lire le chapitre 7](Volume1/FR/chapter-07-evaluer-les-risques-consequences-activite.md)
 
-## Chapitre 8 — Définir les priorités avec un budget et une équipe limités
+## Chapitre 8 — Prioriser avec des moyens limités
 
 [Lire le chapitre 8](Volume1/FR/chapter-08-definir-priorites-budget-equipe-limites.md)
 
-## Chapitre 9 — Concevoir une architecture cible adaptée à la PME
+## Chapitre 9 — Définir une architecture cible proportionnée
 
 [Lire le chapitre 9](Volume1/FR/chapter-09-concevoir-architecture-cible-adaptee-pme.md)
 
