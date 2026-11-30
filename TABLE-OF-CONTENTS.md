@@ -43,15 +43,15 @@ Les chapitres sont ajoutés au dépôt avec leur carte mentale radiale.
 
 ## Chapitre 10 — Documenter l’existant et les décisions
 
-À rédiger.
+[Lire le chapitre 10](Volume1/FR/chapter-10-documenter-existant-decisions.md)
 
 ## Chapitre 11 — Construire et piloter une feuille de route
 
-À rédiger.
+[Lire le chapitre 11](Volume1/FR/chapter-11-construire-feuille-route-securisation.md)
 
 ## Chapitre 12 — Faire un premier contrôle des mesures de base
 
-À rédiger.
+[Lire le chapitre 12](Volume1/FR/chapter-12-faire-premier-controle-mesures-base.md)
 
 ## Projet final
 
