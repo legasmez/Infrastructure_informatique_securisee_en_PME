@@ -24,4 +24,4 @@ Les chapitres français sont classés dans `Volume1/FR/`. Les cartes mentales so
 
 ## État du dépôt
 
-Les chapitres 1 à 9 récupérés sont présents dans le dépôt. Chaque chapitre dispose d’une carte mentale intégrée à son fichier Markdown et conservée comme image dans le dossier `mindmaps/`.
+Les chapitres 1 à 12 sont présents dans le dépôt avec leurs cartes mentales. Le projet final du volume reste à préparer.
