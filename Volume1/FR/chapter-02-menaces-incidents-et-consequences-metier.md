@@ -219,10 +219,6 @@ Consigne : n’attribuez pas de note de risque dans cet exercice. L’objectif e
 5. Le baromètre décrit un échantillon et une période d’enquête ; il ne reflète pas automatiquement la situation, le secteur et les protections de chaque entreprise.
 6. Non. La notification dépend notamment de l’existence d’une violation de données personnelles et de l’évaluation du risque pour les personnes concernées.
 
-## Carte mentale — Chapitre 2
-
-La carte mentale radiale du chapitre a été créée avec « Risques cyber en PME » au centre et les branches consacrées à la menace, la vulnérabilité, l’incident, l’impact métier et au risque.
-
 ## Sources du chapitre
 
 - Cybermalveillance.gouv.fr, **2e édition du baromètre national de la maturité cyber des TPE-PME**, résultats publiés en octobre 2025, [présentation et périmètre de l’étude](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/etude-maturite-cyber-tpe-pme-2025). Les chiffres décrivent l’échantillon et la période de l’enquête ; ils ne prédisent pas le risque d’une PME particulière.
