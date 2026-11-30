@@ -1,6 +1,8 @@
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
+
 # Chapitre 2 — Menaces, incidents et conséquences métier
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - distinguer une menace, une vulnérabilité, un incident, un impact et un risque ;
@@ -9,7 +11,7 @@
 - commencer à relier les scénarios de sécurité aux services métier identifiés au chapitre 1.
 Les exemples de ce chapitre sont pédagogiques. Ils ne décrivent pas des entreprises réelles et ne constituent pas une évaluation du niveau de sécurité d’une organisation.
 
-### 2.1 Pourquoi parler des conséquences avant des outils ?
+## 2.1 Pourquoi parler des conséquences avant des outils ?
 
 Face à une menace, il est tentant de chercher immédiatement un produit : antivirus, pare-feu, sauvegarde ou service de surveillance. Mais un outil ne se choisit correctement que si l’on sait quel problème il doit réduire et quelles activités il doit protéger.
 
@@ -17,7 +19,7 @@ Une même panne technique peut avoir des effets très différents selon le conte
 
 Cybermalveillance.gouv.fr recommande aux organisations de recenser leurs actifs numériques, d’évaluer leur importance pour le fonctionnement de l’activité et d’utiliser cet état des lieux pour définir un plan d’action. C’est le lien entre l’informatique et le métier qui permet de fixer les priorités. 
 
-### 2.2 Cinq notions à ne pas confondre
+## 2.2 Cinq notions à ne pas confondre
 
 Dans les conversations courantes, les mots menace, attaque, incident et risque sont parfois utilisés comme s’ils désignaient la même chose. Ils correspondent pourtant à des étapes différentes de l’analyse.
 La menace
@@ -69,7 +71,7 @@ Menace → faiblesse ou exposition → incident possible → conséquences pour 
 
 Cette représentation aide à organiser l’analyse, mais elle ne constitue pas une formule officielle de calcul. Nous ne lui attribuerons pas de score numérique inventé. Une méthode d’évaluation détaillée sera présentée au chapitre consacré à l’analyse des risques, avec ses sources, son champ d’application et ses limites.
 
-### 2.3 Exemple : un compte de messagerie compromis
+## 2.3 Exemple : un compte de messagerie compromis
 
 Voici un scénario fictif, utilisé pour illustrer les cinq notions.
 
@@ -82,7 +84,7 @@ Ce scénario ne permet pas de conclure qu’une entreprise est vulnérable simpl
 
 Cybermalveillance.gouv.fr indique que l’hameçonnage est une cause fréquente d’incidents déclarés par les TPE-PME dans son baromètre 2025. Ces chiffres décrivent les réponses des entreprises interrogées ; ils ne permettent pas de prédire la probabilité d’une attaque pour une entreprise donnée. 
 
-### 2.4 Exemple : un rançongiciel
+## 2.4 Exemple : un rançongiciel
 
 Un rançongiciel est un logiciel malveillant qui peut bloquer l’accès à un équipement ou à des données, les chiffrer ou les copier, puis exercer une pression financière sur la victime. Cybermalveillance.gouv.fr indique que l’intrusion peut être liée, entre autres, à l’exploitation de failles, à des accès distants insuffisamment sécurisés, à la compromission d’un compte ou à l’infection d’un appareil. Les sauvegardes peuvent également être visées. 
 
@@ -90,7 +92,7 @@ Pour une PME, les conséquences dépendront des systèmes touchés et des soluti
 
 Le terme rançongiciel décrit un type d’attaque ; il ne suffit pas à mesurer l’impact. Pour cela, il faut examiner les activités dépendantes, les données concernées, la durée d’indisponibilité et les moyens de reprise.
 
-### 2.5 Exemple : une panne sans attaque
+## 2.5 Exemple : une panne sans attaque
 
 Tous les incidents ayant un impact sur l’activité ne sont pas des cyberattaques.
 
@@ -103,7 +105,7 @@ Dans ce cas :
 - les commandes ou interventions peuvent être retardées : c’est un impact métier.
 Cet exemple rappelle que la sécurité et la continuité de l’activité doivent aussi tenir compte des pannes, des erreurs humaines et des défaillances de fournisseurs.
 
-### 2.6 Trois propriétés utiles pour décrire les dommages
+## 2.6 Trois propriétés utiles pour décrire les dommages
 
 Pour décrire ce qui peut être affecté, la CNIL emploie notamment les notions de confidentialité, d’intégrité et de disponibilité dans le contexte de la sécurité des données personnelles. Ces notions sont également utiles pour réfléchir plus largement à la protection de l’information, à condition de ne pas confondre leur usage général avec les obligations spécifiques du RGPD. 
 Confidentialité
@@ -121,7 +123,7 @@ Une panne, un rançongiciel, une coupure réseau ou un problème chez un fournis
 
 Un incident peut toucher une ou plusieurs de ces propriétés à la fois. Par exemple, un rançongiciel peut rendre les fichiers indisponibles, les modifier ou les chiffrer, et parfois les copier avant de menacer de les divulguer.
 
-### 2.7 Les conséquences à examiner dans une PME
+## 2.7 Les conséquences à examiner dans une PME
 
 Pour analyser un scénario, il est utile de regarder plusieurs dimensions. Cette liste est un outil pédagogique ; elle ne constitue pas une échelle officielle de gravité.
 Continuité de l’activité
@@ -148,7 +150,7 @@ Obligations et réputation
 - Une communication externe pourrait-elle être nécessaire ?
 En cas de violation de données personnelles, des obligations spécifiques prévues par le RGPD peuvent s’appliquer. La CNIL indique que la notification à l’autorité est requise dans les meilleurs délais et, lorsque les conditions sont réunies, au plus tard dans les 72 heures après en avoir pris connaissance. L’application de cette obligation dépend de la nature de la violation et du risque pour les personnes concernées ; le livre ne doit donc pas présenter ce délai comme applicable à tout incident informatique. 
 
-### 2.8 Ce que montrent les données sur les TPE-PME
+## 2.8 Ce que montrent les données sur les TPE-PME
 
 Le baromètre national Cybermalveillance.gouv.fr 2025 indique que 16 % des entreprises interrogées déclaraient avoir subi un ou plusieurs incidents de sécurité informatique au cours des douze mois précédents. Parmi les entreprises victimes, les conséquences déclarées comprenaient notamment des interruptions d’activité ou de service, le vol ou la destruction de données et une atteinte à l’image. 
 
@@ -159,7 +161,7 @@ Ces résultats doivent être lus avec prudence :
 - ils ne garantissent pas qu’une entreprise ayant mis en place des protections ne connaîtra aucun incident.
 Ils justifient toutefois de ne pas limiter l’analyse à la seule question « avons-nous un antivirus ? ». Il faut aussi comprendre les effets possibles d’une interruption, d’une perte de données ou d’une compromission de compte.
 
-### 2.9 Relier le scénario à l’activité
+## 2.9 Relier le scénario à l’activité
 
 Au chapitre 1, vous avez commencé à décrire les activités et les services numériques. Reprenez ces éléments et examinez chaque scénario selon la même séquence :
 1. Activité concernée : quel travail quotidien pourrait être affecté ?
@@ -170,7 +172,7 @@ Au chapitre 1, vous avez commencé à décrire les activités et les services nu
 6. Informations manquantes : que faut-il confirmer avant de décider d’une mesure ?
 Ne transformez pas une hypothèse en fait. Si vous ne savez pas si les sauvegardes du logiciel métier sont testées, notez « à vérifier » plutôt que « sauvegardes absentes ».
 
-### 2.10 Exercice — Décrire un scénario sans inventer de score
+## 2.10 Exercice — Décrire un scénario sans inventer de score
 
 Choisissez un service numérique de votre entreprise ou reprenez le logiciel de gestion de l’exemple fictif.
 | Élément | Réponse |
@@ -188,7 +190,7 @@ Choisissez un service numérique de votre entreprise ou reprenez le logiciel de 
 
 Consigne : n’attribuez pas de note de risque dans cet exercice. L’objectif est de décrire le scénario et ses conséquences possibles de façon compréhensible et vérifiable. La méthode de priorisation sera traitée plus loin, après l’inventaire et la collecte des informations nécessaires.
 
-### 2.11 Résumé du chapitre
+## 2.11 Résumé du chapitre
 
 - Une menace est une situation susceptible de causer un dommage ; une vulnérabilité est une faiblesse qui peut faciliter ce dommage.
 - Un incident est un événement survenu ou en cours ; un impact correspond aux conséquences pour l’activité et les personnes concernées.
@@ -199,7 +201,7 @@ Consigne : n’attribuez pas de note de risque dans cet exercice. L’objectif e
 - Les statistiques d’enquête donnent un contexte ; elles ne prédisent pas le risque individuel d’une PME.
 - Les obligations réglementaires, notamment celles portant sur les données personnelles, ne s’appliquent qu’en fonction des faits et de leur cadre juridique précis.
 
-### Vérification des acquis
+## Vérification des acquis
 
 1. Quelle différence faites-vous entre une menace et une vulnérabilité ?
 2. Une panne de réseau est-elle nécessairement une cyberattaque ?
@@ -208,7 +210,7 @@ Consigne : n’attribuez pas de note de risque dans cet exercice. L’objectif e
 5. Pourquoi le chiffre d’un baromètre ne permet-il pas de calculer directement le risque d’une entreprise précise ?
 6. Un incident informatique déclenche-t-il automatiquement une notification à la CNIL ?
 
-### Réponses attendues
+## Réponses attendues
 
 1. La menace est une situation susceptible de causer un dommage ; la vulnérabilité est une faiblesse qui peut faciliter l’incident ou en aggraver les conséquences.
 2. Non. Une panne peut être accidentelle ou matérielle.
@@ -217,11 +219,11 @@ Consigne : n’attribuez pas de note de risque dans cet exercice. L’objectif e
 5. Le baromètre décrit un échantillon et une période d’enquête ; il ne reflète pas automatiquement la situation, le secteur et les protections de chaque entreprise.
 6. Non. La notification dépend notamment de l’existence d’une violation de données personnelles et de l’évaluation du risque pour les personnes concernées.
 
-### Carte mentale — Chapitre 2
+## Carte mentale — Chapitre 2
 
 La carte mentale radiale du chapitre a été créée avec « Risques cyber en PME » au centre et les branches consacrées à la menace, la vulnérabilité, l’incident, l’impact métier et au risque.
 
-### Sources du chapitre
+## Sources du chapitre
 
 - Cybermalveillance.gouv.fr, La cybersécurité pour les TPE/PME – enjeux et solutions, mise à jour du 23 novembre 2026.
 - Cybermalveillance.gouv.fr, Rançongiciel : que faire si votre organisation est victime d’une attaque ?, mise à jour du 12 novembre 2026.
@@ -230,6 +232,6 @@ La carte mentale radiale du chapitre a été créée avec « Risques cyber en PM
 - CNIL, Règlement européen : quand faut-il notifier une violation de données à la CNIL ?
 - ANSSI / MesServicesCyber, Parcours de sécurisation complet, structuré autour de familles de risques cyber.
 
-### Carte mentale — Chapitre 2
+## Carte mentale — Chapitre 2
 
 ![Carte mentale du chapitre 2](mindmaps/chapter-02-risques-cyber-pme.png)
