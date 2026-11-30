@@ -68,7 +68,7 @@ Choisissez trois activités : planifier une intervention, communiquer avec un cl
 | Activité | Service numérique | Données utilisées | Dépendances connues | Informations à vérifier |
 | --- | --- | --- | --- | --- |
 | Planifier une intervention | Logiciel de gestion hébergé | Clients, planning, compte rendu | Connexion Internet, fournisseur, comptes salariés | Procédure hors ligne, disponibilité contractuelle |
-| Communiquer avec un client | Messagerie hébergée | Messages et pièces jointes | Comptes, accès Internet, fournisseur de messagerie | MFA, comptes partagés, procédure de récupération |
+| Communiquer avec un client | Messagerie hébergée | Messages ; pièces jointes éventuelles | Comptes, accès Internet, fournisseur de messagerie | MFA, comptes partagés, procédure de récupération |
 | Consulter un dossier technique | Serveur de fichiers local | Documents d’intervention | Poste, réseau local, serveur, sauvegarde | Droits, emplacement des copies, restauration |
 
 Cette table est une première représentation pédagogique. Elle ne constitue pas un inventaire exhaustif ni une validation des contrats ou configurations.
@@ -104,8 +104,8 @@ flowchart TB
   Fichiers --> Sauvegardes["Sauvegardes à vérifier"]
   Prestataire["Prestataire informatique"] -. "Accès et périmètre à confirmer" .-> Admin["Administration des systèmes"]
   Visiteurs["Visiteurs"] --> Invite["Wi-Fi visiteurs"]
-  Invite --> Internet["Accès Internet"]
-  App -. "Fournisseur et dépendances à documenter" .- Fournisseur["Fournisseur du logiciel"]
+  Invite -. "Sortie Internet à confirmer" .-> Internet["Accès Internet"]
+  App -. "Fournisseur et dépendances à documenter" .-> Fournisseur["Fournisseur du logiciel"]
 ```
 
 Pour chaque relation, notez :
