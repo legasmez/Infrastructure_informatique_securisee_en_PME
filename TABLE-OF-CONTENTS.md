@@ -13,7 +13,7 @@ Les chapitres sont ajoutés au dépôt avec leur carte mentale radiale.
 
 [Lire le chapitre 2](Volume1/FR/chapter-02-menaces-incidents-et-consequences-metier.md)
 
-## Chapitre 3 — Identifier les actifs et les informations essentiels
+## Chapitre 3 — Identifier les actifs essentiels et les informations associées
 
 [Lire le chapitre 3](Volume1/FR/chapter-03-identifier-les-actifs-essentiels.md)
 
