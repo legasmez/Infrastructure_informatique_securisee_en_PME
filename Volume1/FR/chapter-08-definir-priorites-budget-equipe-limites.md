@@ -208,11 +208,13 @@ Classez ensuite les actions par horizon de traitement. Justifiez l’ordre reten
 
 ## Sources et repères
 
-- ANSSI, Mesures Cyber Préventives Prioritaires. MesServicesCyber
-- ANSSI, Parcours Cyberdépart. MesServicesCyber
-- Cybermalveillance.gouv.fr, Comment piloter sa cybersécurité ? Assistance aux victimes de cybermalveillance
-- CNIL, recommandations relatives au pilotage de la sécurité des traitements de données
+- Cybermalveillance.gouv.fr, **Comment piloter sa cybersécurité ?**, [guide pour les dirigeants](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), pour l’organisation et la priorisation des actions.
+- ANSSI, **Mesures Cyber Préventives Prioritaires**, [ressource officielle MesServicesCyber](https://messervices.cyber.gouv.fr/guides/mesures-cyber-preventives-prioritaires). Ces mesures constituent des repères de prévention et ne remplacent pas l’analyse du contexte de l’entreprise.
+- ANSSI, **Cyberdépart**, [parcours officiel](https://messervices.cyber.gouv.fr/cyberdepart), pour des premières mesures de sécurisation.
+- CNIL, **Guide de la sécurité des données personnelles**, édition 2024, [guide officiel](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles). Sa portée concerne la sécurité des traitements de données personnelles.
+- Les horizons, catégories de statut et tableaux de priorisation de ce chapitre sont des outils éditoriaux ; ils ne constituent ni un barème ANSSI ni une méthode de scoring normative.
 
+Documents consultés le 30 novembre 2026 ; revalider les pages et le cadre applicable avant publication.
 ## Carte mentale — Chapitre 8
 
 ![Carte mentale du chapitre 8](mindmaps/chapter-08-prioriser-actions.png)
