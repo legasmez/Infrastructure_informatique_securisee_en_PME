@@ -53,6 +53,6 @@ Les chapitres sont ajoutés au dépôt avec leur carte mentale radiale.
 
 [Lire le chapitre 12](Volume1/FR/chapter-12-faire-premier-controle-mesures-base.md)
 
-## Projet final
+## Projet final — Atelier Martin
 
-Produire l’inventaire, la cartographie simplifiée et un plan d’action priorisé pour une PME fictive.
+[Lire le projet final](Volume1/FR/projet-final-atelier-martin.md)
