@@ -129,3 +129,10 @@ Les chapitres 8 et 9 disposent désormais d’éléments de réponse aux questio
 Ces corrections portent sur la structure Markdown et les intitulés, sans réécriture du contenu pédagogique existant. Les seuls ajouts de contenu sont les réponses attendues des chapitres 8 et 9.
 
 **Points encore ouverts :** rédaction des chapitres 10 à 12 et du projet final ; harmonisation et datation des références ; vérification de la longueur par une maquette 6 × 9 pouces ; relecture éditoriale complète après finalisation du volume.
+
+
+## Avancement après rédaction des chapitres 10 à 12 — 30 novembre 2026
+
+Les chapitres 10 à 12 et leurs cartes mentales sont maintenant présents dans le dépôt. Les fichiers comprennent objectifs, situation d’ouverture, démarche, précautions et limites, exemple, exercice, questions avec réponses attendues, récapitulatif et sources officielles.
+
+Le contrôle éditorial et technique décrit dans le présent rapport portait initialement sur les chapitres 1 à 9. Les nouveaux chapitres n’ont pas encore reçu cette batterie de contrôle complète. Le projet final reste également à rédiger ; une relecture complète du volume et une vérification de la pagination 6 × 9 pouces seront à effectuer une fois ce projet terminé.
