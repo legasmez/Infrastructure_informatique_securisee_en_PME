@@ -1,6 +1,8 @@
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
+
 # Chapitre 3 — Identifier les actifs et les informations essentiels
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - reconnaître les principaux actifs numériques d’une PME ;
@@ -9,7 +11,7 @@
 - noter les informations inconnues sans les remplacer par des suppositions ;
 - préparer un inventaire exploitable pour la cartographie et l’évaluation des risques.
 
-### 3.1 Qu’est-ce qu’un actif ?
+## 3.1 Qu’est-ce qu’un actif ?
 
 Un actif est un élément auquel l’entreprise attache une valeur parce qu’il contribue à son activité, contient des informations utiles ou permet de fournir un service.
 
@@ -27,7 +29,7 @@ Cette définition large est utile parce que protéger uniquement les machines ne
 
 Le guide de l’ANSSI destiné aux TPE-PME recommande de recenser le parc informatique, les actifs métier, les équipements, les logiciels, les données et les services utilisés. Cybermalveillance.gouv.fr recommande également de prendre en compte les actifs numériques internes et externalisés, ainsi que leurs responsables. 
 
-### 3.2 Partir du métier, puis descendre vers la technique
+## 3.2 Partir du métier, puis descendre vers la technique
 
 L’inventaire doit commencer par les activités que l’entreprise doit assurer. Cette approche évite de produire une liste de matériel sans comprendre son importance.
 
@@ -49,7 +51,7 @@ Elle peut dépendre :
 - d’un fournisseur qui héberge l’application.
 Si l’un de ces éléments tombe en panne, l’effet sur l’activité dépend de la manière dont l’entreprise travaille et des solutions de secours disponibles. Il faudra donc relever les dépendances, sans décider trop tôt qu’un élément est « critique » ou « sans importance ».
 
-### 3.3 Les grandes familles d’actifs à recenser
+## 3.3 Les grandes familles d’actifs à recenser
 
 3.3.1 Activités et services métier
 Commencez par lister les activités et services que l’entreprise doit fournir. Par exemple :
@@ -123,7 +125,7 @@ Relevez le service fourni, son usage, le fournisseur, le contact connu et les d�
 
 Le ReCyF comporte des dispositions sur la maîtrise de l’écosystème pour les entités auxquelles il s’applique, notamment le recensement des fournisseurs et des interconnexions. Là encore, il faudra vérifier l’applicabilité réglementaire avant d’en faire une exigence pour une entreprise donnée. 
 
-### 3.4 Séparer l’inventaire métier et l’inventaire technique
+## 3.4 Séparer l’inventaire métier et l’inventaire technique
 
 Il peut être tentant de tout mettre dans une seule longue liste. Cela devient vite difficile à lire, car les activités, les données et les appareils ne répondent pas aux mêmes questions.
 
@@ -136,7 +138,7 @@ Une approche pratique consiste à maintenir des listes liées entre elles :
 6. Liste des fournisseurs et prestataires : quelles dépendances sont externalisées.
 Cette organisation est une proposition pédagogique pour rendre l’inventaire plus facile à maintenir. Ce n’est pas un modèle imposé par l’ANSSI ou la CNIL. L’ANSSI recommande bien de recenser plusieurs catégories d’actifs, mais l’entreprise doit adapter la forme de ses documents à son contexte. 
 
-### 3.5 Quelles informations noter ?
+## 3.5 Quelles informations noter ?
 
 Un inventaire initial peut contenir les champs suivants :
 | Champ proposé | À quoi il sert |
@@ -158,7 +160,7 @@ Ces champs sont un outil éditorial de travail, pas une liste normative. Une pet
 
 Évitez de collecter des détails qui n’aident pas à comprendre ou à sécuriser le système. Par exemple, les mots de passe, clés privées, secrets d’API et codes de récupération ne doivent pas figurer dans une feuille d’inventaire ordinaire. Leur gestion relève de moyens de stockage et de contrôle spécifiques.
 
-### 3.6 Comment découvrir les actifs oubliés ?
+## 3.6 Comment découvrir les actifs oubliés ?
 
 L’inventaire initial est rarement complet. On peut croiser plusieurs sources d’information :
 - entretiens avec les personnes qui utilisent les outils ;
@@ -181,7 +183,7 @@ Questions à poser aux utilisateurs
 - Existe-t-il un outil utilisé par l’équipe mais absent de la liste officielle ?
 Ces questions servent à découvrir les usages ; elles ne constituent pas un audit de conformité.
 
-### 3.7 Gérer les inconnues et les contradictions
+## 3.7 Gérer les inconnues et les contradictions
 
 Une information inconnue ne doit pas être remplacée par une supposition. Il est préférable de noter :
 - à vérifier si la réponse n’est pas connue ;
@@ -197,7 +199,7 @@ Exemple :
 
 Cette manière de travailler rend visibles les limites de l’inventaire et aide à transformer les questions non résolues en actions.
 
-### 3.8 Exemple pédagogique : premier inventaire d’Atelier Martin
+## 3.8 Exemple pédagogique : premier inventaire d’Atelier Martin
 
 L’exemple d’« Atelier Martin » est fictif et poursuit le cas présenté dans les chapitres précédents.
 | Identifiant | Élément | Catégorie | Usage métier | Responsable ou source à vérifier |
@@ -212,7 +214,7 @@ L’exemple d’« Atelier Martin » est fictif et poursuit le cas présenté da
 
 Cet extrait n’affirme pas que les actifs sont sécurisés. Il fournit un point de départ pour les relier, vérifier les informations et repérer les éléments manquants.
 
-### 3.9 Quand mettre à jour l’inventaire ?
+## 3.9 Quand mettre à jour l’inventaire ?
 
 Un inventaire perd rapidement sa valeur s’il n’est jamais revu. Il doit être mis à jour lorsqu’un changement important survient : arrivée d’un nouveau service, remplacement d’un système, changement de prestataire, évolution d’une activité ou retrait d’un équipement.
 
@@ -220,7 +222,7 @@ Pour les entités concernées par les exigences correspondantes, le ReCyF prévo
 
 Pour une PME, la règle pratique peut être simple : lorsqu’un changement touche un service métier ou un outil numérique, mettre à jour les entrées concernées et noter qui a confirmé la modification.
 
-### 3.10 Exercice — Recenser les actifs d’une activité
+## 3.10 Exercice — Recenser les actifs d’une activité
 
 Choisissez une activité métier de votre entreprise, ou utilisez l’exemple fictif « préparer une intervention client ».
 
@@ -238,7 +240,7 @@ Complétez le tableau :
 
 Consigne : n’incluez aucun mot de passe ni secret technique dans ce tableau. Si vous n’avez pas pu confirmer une information, indiquez-le explicitement.
 
-### 3.11 Résumé du chapitre
+## 3.11 Résumé du chapitre
 
 - Un actif est un élément qui contribue à l’activité, contient de l’information utile ou soutient un service.
 - L’inventaire doit couvrir le métier et les éléments techniques : activités, données, équipements, logiciels, comptes, services externalisés et fournisseurs.
@@ -248,7 +250,7 @@ Consigne : n’incluez aucun mot de passe ni secret technique dans ce tableau. S
 - Le format proposé dans ce chapitre est pédagogique et adaptable, pas un formulaire officiel.
 - L’inventaire décrit ce qui existe ; il ne prouve pas que les éléments sont bien protégés.
 
-### Vérification des acquis
+## Vérification des acquis
 
 1. Pourquoi un service cloud doit-il figurer dans l’inventaire même si l’entreprise ne possède pas le serveur ?
 2. Quelle différence y a-t-il entre l’inventaire de l’infrastructure et le registre des traitements de données personnelles ?
@@ -256,7 +258,7 @@ Consigne : n’incluez aucun mot de passe ni secret technique dans ce tableau. S
 4. Que faire si l’on ne sait pas si un ancien serveur est encore utilisé ?
 5. Pourquoi ne faut-il pas inscrire de mots de passe dans une feuille d’inventaire ?
 
-### Réponses attendues
+## Réponses attendues
 
 1. Parce que l’entreprise peut dépendre du service pour ses activités, ses données ou ses communications.
 2. L’inventaire décrit les éléments numériques qui soutiennent l’activité ; le registre RGPD décrit les traitements de données personnelles et les informations requises à leur sujet.
@@ -264,13 +266,13 @@ Consigne : n’incluez aucun mot de passe ni secret technique dans ce tableau. S
 4. Le marquer comme « à confirmer » et désigner une source ou une personne chargée de vérifier.
 5. Parce qu’une feuille d’inventaire n’est pas un coffre sécurisé pour les secrets d’authentification.
 
-### Sources du chapitre
+## Sources du chapitre
 
 - ANSSI, Question n° 1 — Connaissez-vous bien votre parc informatique et vos actifs métier ?, guide TPE-PME, version disponible sur MesServicesCyber.
 - ANSSI, Référentiel Cyber France (ReCyF), version de travail disponible sur MesServicesCyber ; objectifs sur le recensement des SI et la maîtrise de l’écosystème.
 - Cybermalveillance.gouv.fr, Comment piloter sa cybersécurité ?, mise à jour du 5 octobre 2026.
 - CNIL, Le registre des activités de traitement et Registre des activités de traitement.
 
-### Carte mentale — Chapitre 3
+## Carte mentale — Chapitre 3
 
 ![Carte mentale du chapitre 3](mindmaps/chapter-03-actifs-essentiels.png)
