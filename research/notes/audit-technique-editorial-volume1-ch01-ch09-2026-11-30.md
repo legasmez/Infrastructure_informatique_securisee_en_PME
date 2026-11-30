@@ -92,3 +92,29 @@ Aucune erreur technique majeure n’a été relevée dans les affirmations exami
 **Les chapitres 1 à 9 sont cohérents comme manuscrit pédagogique de travail. Avant la mise en page, traiter la normalisation Markdown, compléter et dater les références, harmoniser les corrigés des chapitres 8 et 9, puis vérifier le volume par une maquette 9 pouces.**
 
 Cet audit est ajouté séparément au dépôt. Aucun passage du manuscrit n’a été corrigé ou réécrit.
+
+
+## Vérification de conformité au plan pédagogique détaillé
+
+Cette vérification compare le contenu déjà rédigé au plan directeur et au plan détaillé du volume 1 ajoutés au dépôt le 30 novembre 2026.
+
+### Conformité du parcours
+
+Les chapitres 1 à 9 suivent la même progression que le plan : activité et dépendances, risques, actifs, inventaire, cartographie, responsabilités, appréciation des risques, priorisation et architecture cible. Le chapitre 6 traite effectivement comptes et prestataires en plus des rôles, alors que le nouveau plan détaillé intitule ce chapitre « Définir les rôles et les responsabilités ». Le contenu reste pertinent ; le titre devra être harmonisé si ce plan est validé.
+
+Le chapitre 9 reste généralement au niveau de la conception et précise que les configurations techniques dépendent de l’environnement. Cela correspond à la séparation prévue avec les volumes ultérieurs sur le réseau et les systèmes. Lors de la relecture, conserver cette limite et déplacer toute procédure de configuration détaillée qui dépasserait le niveau conceptuel.
+
+### Conformité de la méthode commune
+
+Les neuf chapitres disposent d’objectifs, d’explications, d’exemples pédagogiques ou de scénarios, d’exercices, de questions de compréhension, de résumés et de cartes mentales. Ils correspondent donc globalement au cycle pédagogique défini.
+
+La méthode commune devra toutefois être appliquée plus explicitement et de façon régulière à la rédaction des chapitres 10 à 12 : situation concrète d’ouverture, notions expliquées avant emploi, risque et objectif, méthode avec prérequis et limites, moyen de vérification, erreurs fréquentes, exercice, récapitulatif et contrôle des acquis. Les chapitres existants abordent plusieurs de ces éléments dans le texte, mais la structure n’est pas encore uniforme. Les chapitres 8 et 9 ne présentent pas de corrigé des questions, contrairement aux chapitres précédents.
+
+### Réserves éditoriales
+
+- La normalisation Markdown signalée dans cet audit reste nécessaire avant toute conversion fiable en livre.
+- Le titre du chapitre 6 varie entre le plan détaillé et la table des matières/manuscrit ; décider du libellé définitif avant la passe éditoriale.
+- Le contenu détaillé de chaque chapitre doit être contrôlé contre les acquis et la limite de périmètre écrits dans le plan, pas seulement contre son titre.
+- Les six volumes sont un parcours proposé, explicitement non contraignant. Leur nombre doit rester à confirmer après estimation de la matière à traiter.
+
+**Conclusion de conformité :** le plan du volume 1 est globalement conforme à la structure déjà rédigée des chapitres 1 à 9 et conserve le même ordre pédagogique. Les écarts actuels concernent surtout l’harmonisation du titre du chapitre 6, l’application plus régulière du cycle pédagogique, les corrigés des chapitres 8 et 9 et la mise en forme technique. Aucune modification des chapitres n’a été effectuée pendant cette vérification.
