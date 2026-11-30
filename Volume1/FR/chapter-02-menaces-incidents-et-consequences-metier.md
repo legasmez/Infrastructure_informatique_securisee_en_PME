@@ -225,13 +225,11 @@ La carte mentale radiale du chapitre a été créée avec « Risques cyber en PM
 
 ## Sources du chapitre
 
-- Cybermalveillance.gouv.fr, La cybersécurité pour les TPE/PME – enjeux et solutions, mise à jour du 23 novembre 2026.
-- Cybermalveillance.gouv.fr, Rançongiciel : que faire si votre organisation est victime d’une attaque ?, mise à jour du 12 novembre 2026.
-- Cybermalveillance.gouv.fr, 2ᵉ édition du baromètre national de la maturité cyber des TPE-PME, publiée en 2025.
-- CNIL, Violation de données et Sécurité : gérer les incidents et les violations.
-- CNIL, Règlement européen : quand faut-il notifier une violation de données à la CNIL ?
-- ANSSI / MesServicesCyber, Parcours de sécurisation complet, structuré autour de familles de risques cyber.
+- Cybermalveillance.gouv.fr, **2e édition du baromètre national de la maturité cyber des TPE-PME**, résultats publiés en octobre 2025, [présentation et périmètre de l’étude](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/etude-maturite-cyber-tpe-pme-2025). Les chiffres décrivent l’échantillon et la période de l’enquête ; ils ne prédisent pas le risque d’une PME particulière.
+- Cybermalveillance.gouv.fr, **Comment piloter sa cybersécurité ?**, [guide pour les dirigeants](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), pour l’approche par les conséquences et les priorités.
+- CNIL, **Sécurité : gérer les incidents et les violations**, [fiche pratique](https://www.cnil.fr/fr/securite-gerer-les-incidents-et-les-violations) ; et **Notifier une violation de données personnelles**, [règles et téléservice](https://www.cnil.fr/fr/services-en-ligne/notifier-une-violation-de-donnees-personnelles). Les délais et obligations cités concernent les violations de données personnelles et s’appliquent selon les critères prévus par le RGPD ; ils ne s’étendent pas automatiquement à tout incident informatique.
 
+Pages consultées le 30 novembre 2026. Les statistiques et contenus dynamiques devront être revalidés avant publication.
 ## Carte mentale — Chapitre 2
 
 ![Carte mentale du chapitre 2](mindmaps/chapter-02-risques-cyber-pme.png)
