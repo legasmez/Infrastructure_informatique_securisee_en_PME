@@ -1,6 +1,6 @@
 **Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
 
-# Chapitre 3 — Identifier les actifs et les informations essentiels
+# Chapitre 3 — Identifier les actifs essentiels et les informations associées
 
 ## Objectifs du chapitre
 
