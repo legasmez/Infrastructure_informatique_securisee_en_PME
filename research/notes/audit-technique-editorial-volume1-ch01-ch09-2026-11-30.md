@@ -118,3 +118,14 @@ La méthode commune devra toutefois être appliquée plus explicitement et de fa
 - Les six volumes sont un parcours proposé, explicitement non contraignant. Leur nombre doit rester à confirmer après estimation de la matière à traiter.
 
 **Conclusion de conformité :** le plan du volume 1 est globalement conforme à la structure déjà rédigée des chapitres 1 à 9 et conserve le même ordre pédagogique. Les écarts actuels concernent surtout l’harmonisation du titre du chapitre 6, l’application plus régulière du cycle pédagogique, les corrigés des chapitres 8 et 9 et la mise en forme technique. Aucune modification des chapitres n’a été effectuée pendant cette vérification.
+
+
+## Mise en œuvre des corrections éditoriales — 30 novembre 2026
+
+À la suite de l’audit, les fichiers des chapitres 1 à 9 ont été normalisés pour le rendu Markdown : titres structurés, sections hiérarchisées et contenus tabulaires convertis en tableaux lisibles. Les cartes mentales intégrées sont conservées. Les intitulés des chapitres 3 à 9 ont été alignés sur le plan pédagogique détaillé.
+
+Les chapitres 8 et 9 disposent désormais d’éléments de réponse aux questions de compréhension, cohérents avec le format des chapitres précédents. Ces réponses sont indicatives et doivent rester adaptées aux hypothèses des exercices.
+
+Ces corrections portent sur la structure Markdown et les intitulés, sans réécriture du contenu pédagogique existant. Les seuls ajouts de contenu sont les réponses attendues des chapitres 8 et 9.
+
+**Points encore ouverts :** rédaction des chapitres 10 à 12 et du projet final ; harmonisation et datation des références ; vérification de la longueur par une maquette 6 × 9 pouces ; relecture éditoriale complète après finalisation du volume.
