@@ -188,8 +188,9 @@ Pour chaque document, ajoutez une date, un propriétaire et son périmètre. N�
 ## Sources et repères
 
 - ANSSI, [Cartographie du système d’information — guide d’élaboration en cinq étapes](https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf).
+- ANSSI, [Architecture sécurisée de SI (publié le 8 août 2025)](https://messervices.cyber.gouv.fr/guides/architecture-securisee-de-si).
 - ANSSI, [Structurer ses mesures de sécurité](https://cyber.gouv.fr/securisation/gestion-de-crise/anticiper-gerer-une-crise-cyber/structurer-ses-mesures-de-securite/).
-- ANSSI, [Référentiel de mesures Cyber — mesure sur le dossier d’architecture](https://monservicesecurise.cyber.gouv.fr/referentiel-mesures) ; consulter la version et le périmètre applicables.
+- ANSSI, [ReCyF v2.5, document de travail du 17 mars 2026](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf) ; vérifier le statut et le champ d’application avant d’en tirer une obligation.
 - CNIL, [Guide de la sécurité des données personnelles](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles).
 
 ## Carte mentale — Chapitre 10
