@@ -268,11 +268,12 @@ Consigne : n’incluez aucun mot de passe ni secret technique dans ce tableau. S
 
 ## Sources du chapitre
 
-- ANSSI, Question n° 1 — Connaissez-vous bien votre parc informatique et vos actifs métier ?, guide TPE-PME, version disponible sur MesServicesCyber.
-- ANSSI, Référentiel Cyber France (ReCyF), version de travail disponible sur MesServicesCyber ; objectifs sur le recensement des SI et la maîtrise de l’écosystème.
-- Cybermalveillance.gouv.fr, Comment piloter sa cybersécurité ?, mise à jour du 5 octobre 2026.
-- CNIL, Le registre des activités de traitement et Registre des activités de traitement.
+- ANSSI, **Guide de cybersécurité pour les TPE-PME**, question 1, « Connaissez-vous bien votre parc informatique et vos actifs métier ? », version 2.5 (décembre 2024), [PDF officiel](https://messervices.cyber.gouv.fr/documents-guides/20241212_np_anssi_guide_tpe-pme_v2.pdf).
+- Cybermalveillance.gouv.fr, **Comment piloter sa cybersécurité ?**, [guide pour les dirigeants](https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/gestion-cybersecurite-dirigeants), pour le recensement des actifs internes et externalisés.
+- ANSSI, **Référentiel Cyber France (ReCyF), version 2.5 du 17 mars 2026**, [document de travail](https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf). À utiliser comme repère de sécurisation et non comme obligation générale applicable à toute PME.
+- CNIL, **Guide de la sécurité des données personnelles**, édition 2024, [guide officiel](https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles). La distinction entre actifs de sécurité et registre des traitements ne remplace pas les obligations RGPD propres à l’organisme.
 
+Documents consultés le 30 novembre 2026 ; vérifier leur version et le cadre applicable avant publication.
 ## Carte mentale — Chapitre 3
 
 ![Carte mentale du chapitre 3](mindmaps/chapter-03-actifs-essentiels.png)
