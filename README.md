@@ -2,6 +2,12 @@
 
 Collection pratique consacrée à la conception et à l’amélioration d’infrastructures informatiques sécurisées dans les petites et moyennes entreprises.
 
+## Plans de travail
+
+- [Plan directeur de la collection](COLLECTION-PLAN-DIRECTEUR.md)
+- [Plan pédagogique détaillé du volume 1](Volume1/PLAN-DETAILLE.md)
+- [Table des matières et état d’avancement](TABLE-OF-CONTENTS.md)
+
 ## Manuscrit
 
 Les chapitres français sont classés dans `Volume1/FR/`. Les cartes mentales sont conservées dans `Volume1/FR/mindmaps/`.
@@ -19,5 +25,3 @@ Les chapitres français sont classés dans `Volume1/FR/`. Les cartes mentales so
 ## État du dépôt
 
 Les chapitres 1 à 9 récupérés sont présents dans le dépôt. Chaque chapitre dispose d’une carte mentale intégrée à son fichier Markdown et conservée comme image dans le dossier `mindmaps/`.
-
-Le plan complet du volume est disponible dans [TABLE-OF-CONTENTS.md](TABLE-OF-CONTENTS.md).
