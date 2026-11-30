@@ -80,3 +80,10 @@ Le format visé est le broché 6 × 9 pouces, avec un objectif de 350 pages mini
 Le projet final « Atelier Martin » est maintenant ajouté dans le manuscrit et relié à la table des matières. Il regroupe inventaire, cartographie de dépendances, rôles, analyse qualitative, architecture cible, feuille de route, contrôle documentaire et corrigé indicatif. Les données du cas sont explicitement fictives et les informations manquantes restent signalées comme points à vérifier.
 
 Le contrôle final des chapitres 1 à 12 reste valide pour son périmètre. Le projet final lui-même devra faire l’objet d’une vérification de sources, de cohérence avec les chapitres et de rendu avant la relecture complète et la maquette de pagination.
+
+
+## Mise à jour — Projet final contrôlé le 30 novembre 2026
+
+Le projet final Atelier Martin a fait l’objet d’une revue distincte. Les corrections portent sur la cartographie (dépendances à confirmer et identifiants ACT), le développement de l’acronyme MFA, la formulation de l’événement de risque et la clarification de l’ordre indicatif des actions. Les liens vers les sources officielles et leurs dates ou versions disponibles ont été vérifiés.
+
+Le projet est conforme comme exercice pédagogique. Le contrôle de son contenu est terminé ; restent la validation du rendu Mermaid et des tableaux dans la maquette 6 × 9 pouces ainsi que la relecture transversale du volume assemblé.
