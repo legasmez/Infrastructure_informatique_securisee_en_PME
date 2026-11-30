@@ -1,6 +1,8 @@
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
+
 # Chapitre 5 — Cartographier les connexions et dépendances
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - expliquer à quoi sert une cartographie du système d’information ;
@@ -9,7 +11,7 @@
 - produire une première vue compréhensible de l’infrastructure d’une PME ;
 - noter les informations incertaines et mettre la cartographie à jour au fil des changements.
 
-### 5.1 Pourquoi faire une cartographie ?
+## 5.1 Pourquoi faire une cartographie ?
 
 L’inventaire du chapitre précédent répond à la question : quels éléments composent ou soutiennent le système d’information ?
 
@@ -26,7 +28,7 @@ Connaître ces relations aide à :
 - faciliter l’analyse d’un incident.
 Le guide de l’ANSSI présente la cartographie comme une démarche progressive, participative et itérative. Il recommande de définir le périmètre et le niveau de détail, puis d’enrichir et d’affiner les vues au fil du temps. La cartographie n’a donc pas besoin d’être parfaite dès sa première version. 
 
-### 5.2 Une cartographie n’est pas un simple dessin du réseau
+## 5.2 Une cartographie n’est pas un simple dessin du réseau
 
 Le mot cartographie peut faire penser à un schéma montrant uniquement les câbles, les équipements et les adresses IP. Cette vue technique peut être utile, mais elle ne montre pas toujours pourquoi les systèmes existent ni quelles activités en dépendent.
 
@@ -39,7 +41,7 @@ Toutes les vues ne sont pas nécessaires dans chaque situation. Le niveau de dé
 
 L’ANSSI souligne que les vues et leur niveau de granularité doivent être choisis selon le périmètre, les objectifs, les enjeux de sécurité et la maturité de l’organisation. 
 
-### 5.3 Définir le périmètre avant de dessiner
+## 5.3 Définir le périmètre avant de dessiner
 
 Une cartographie trop vaste peut devenir difficile à produire et à maintenir. Commencez par préciser ce que vous voulez représenter.
 
@@ -64,7 +66,7 @@ Facturation
 
 Cette vue n’indique pas encore les adresses réseau, les ports ou les configurations. Elle expose le chemin général d’une activité et les services numériques qui la soutiennent.
 
-### 5.4 Les types de relations à représenter
+## 5.4 Les types de relations à représenter
 
 Une carte utile doit distinguer les relations. Une simple ligne sans explication peut laisser plusieurs interprétations.
 Dépendance métier
@@ -90,7 +92,7 @@ Exemple : les postes de travail accèdent à un serveur de fichiers sur le rése
 
 Pour chaque lien, indiquez ce qui est connu. Si le type de connexion ou la direction de l’échange ne sont pas confirmés, notez-le comme inconnu plutôt que de le deviner.
 
-### 5.5 Représenter les dépendances externes
+## 5.5 Représenter les dépendances externes
 
 Une entreprise peut dépendre d’éléments qui ne se trouvent pas dans ses locaux :
 - opérateur Internet ;
@@ -104,7 +106,7 @@ Ces dépendances doivent apparaître sur la carte lorsqu’elles jouent un rôle
 
 Le ReCyF de l’ANSSI prévoit, pour les entités concernées, une cartographie de l’écosystème indiquant notamment les prestataires et fournisseurs informatiques et les interconnexions avec leurs systèmes d’information. Le référentiel étant publié comme document de travail et son applicabilité dépendant du périmètre de chaque entité, cette exigence ne doit pas être présentée comme une obligation générale pour toutes les PME. 
 
-### 5.6 Créer une première cartographie par étapes
+## 5.6 Créer une première cartographie par étapes
 
 Le guide de l’ANSSI propose une démarche en cinq étapes. Pour notre travail, nous l’adaptons à une première cartographie de PME en conservant le principe : définir le besoin, choisir le périmètre, recueillir l’information, produire des vues, puis les faire vivre. 
 Étape 1 — Définir l’objectif et les destinataires
@@ -152,7 +154,7 @@ Demandez :
 - La carte reste-t-elle lisible pour son destinataire ?
 Mettez ensuite à jour les éléments touchés lorsqu’un service, un fournisseur, une activité ou une connexion change. L’ANSSI recommande une démarche itérative et incrémentale : enrichir les vues au fur et à mesure plutôt que viser un dessin exhaustif en une seule fois. 
 
-### 5.7 Exemple pédagogique : traitement d’une commande
+## 5.7 Exemple pédagogique : traitement d’une commande
 
 L’exemple suivant est fictif et prolonge le cas d’Atelier Martin.
 Client
@@ -185,7 +187,7 @@ Cette représentation fait apparaître plusieurs points à confirmer :
 - existe-t-il une procédure manuelle en cas d’indisponibilité ?
 Le schéma ne constitue pas une analyse technique complète. Il sert à guider les vérifications suivantes.
 
-### 5.8 Ne pas confondre une flèche avec une preuve
+## 5.8 Ne pas confondre une flèche avec une preuve
 
 Une flèche représente une relation que l’on pense connaître. Elle ne prouve pas que cette relation fonctionne comme prévu ou qu’elle est sécurisée.
 
@@ -197,7 +199,7 @@ Par exemple, tracer une flèche entre un prestataire et un serveur ne dit pas :
 - si le contrat encadre cette intervention.
 La cartographie peut révéler les questions à poser, mais elle ne remplace ni une vérification de configuration ni une analyse contractuelle.
 
-### 5.9 Limiter les détails sensibles
+## 5.9 Limiter les détails sensibles
 
 Une cartographie peut révéler des informations utiles à un attaquant si elle est diffusée sans contrôle. Selon son objectif, vous pouvez produire plusieurs versions :
 - une vue simplifiée pour la direction ou les métiers ;
@@ -207,7 +209,7 @@ Une cartographie peut révéler des informations utiles à un attaquant si elle 
 
 Cette séparation des vues est une précaution pratique ; elle ne signifie pas qu’il existe une forme unique ou obligatoire de cartographie.
 
-### 5.10 Quand une vue technique plus détaillée est-elle nécessaire ?
+## 5.10 Quand une vue technique plus détaillée est-elle nécessaire ?
 
 Une cartographie métier n’est pas suffisante pour configurer un pare-feu, analyser un trafic ou intervenir sur une architecture complexe. Pour ces tâches, il peut être nécessaire de disposer de vues techniques spécifiques :
 - réseau logique et équipements ;
@@ -221,7 +223,7 @@ Le niveau de détail doit correspondre à l’objectif et aux compétences dispo
 
 L’ANSSI indique qu’une cartographie peut soutenir la protection, la défense et la résilience du système d’information. Son guide de gestion de crise souligne également l’intérêt de connaître les systèmes qui soutiennent les services critiques et leurs interdépendances afin d’évaluer le périmètre et les impacts d’un incident. 
 
-### 5.11 Exercice — Cartographier une activité de PME
+## 5.11 Exercice — Cartographier une activité de PME
 
 À partir d’une activité recensée aux chapitres précédents :
 1. écrivez l’activité en haut de votre feuille ;
@@ -240,7 +242,7 @@ Tableau d’accompagnement
 | Logiciel métier | Données clients | Stockage et consultation | Responsable métier | Confirmé |
 | Prestataire informatique | Serveur ou application | Maintenance distante | Contrat / prestataire | À vérifier |
 
-### 5.12 Résumé du chapitre
+## 5.12 Résumé du chapitre
 
 - L’inventaire liste les éléments ; la cartographie montre les relations et les dépendances.
 - Une cartographie peut comporter plusieurs vues selon l’objectif et le destinataire.
@@ -251,7 +253,7 @@ Tableau d’accompagnement
 - Le guide de l’ANSSI recommande une démarche progressive, participative, itérative et adaptée au contexte.
 - La cartographie doit être protégée et mise à jour lorsque l’environnement évolue.
 
-### Vérification des acquis
+## Vérification des acquis
 
 1. Quelle différence y a-t-il entre un inventaire et une cartographie ?
 2. Pourquoi faut-il définir le périmètre avant de dessiner ?
@@ -260,7 +262,7 @@ Tableau d’accompagnement
 5. Pourquoi peut-on créer des versions différentes de la cartographie ?
 6. Quelle approche l’ANSSI recommande-t-elle pour construire et enrichir une cartographie ?
 
-### Réponses attendues
+## Réponses attendues
 
 1. L’inventaire recense les éléments ; la cartographie représente les liens et dépendances entre eux.
 2. Pour garder un objectif clair et un niveau de détail adapté aux personnes qui utiliseront la carte.
@@ -269,12 +271,12 @@ Tableau d’accompagnement
 5. Les destinataires n’ont pas tous besoin du même niveau de détail, et certaines informations doivent être diffusées de manière limitée.
 6. Une démarche pragmatique, participative, pérenne, incrémentale et itérative.
 
-### Sources du chapitre
+## Sources du chapitre
 
 - ANSSI / MesServicesCyber, Cartographie du système d’information, guide d’élaboration en cinq étapes.
 - ANSSI, Guide de gestion de crise cyber, recommandations sur l’identification des systèmes, services et interdépendances nécessaires à la compréhension d’un incident.
 - ANSSI / MesServicesCyber, Référentiel Cyber France (ReCyF), version de travail ; cartographie des systèmes et de l’écosystème pour les entités concernées.
 
-### Carte mentale — Chapitre 5
+## Carte mentale — Chapitre 5
 
 ![Carte mentale du chapitre 5](mindmaps/chapter-05-cartographie-connexions.png)
