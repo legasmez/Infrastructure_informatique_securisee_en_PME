@@ -21,7 +21,7 @@ Le volume progresse de la compréhension métier vers une première décision d�
 **Mise en pratique :** relier des scénarios documentés aux conséquences possibles pour l’entreprise.  
 **Base documentaire :** ANSSI/ReCyF et parcours de sécurisation ; baromètre Cybermalveillance TPE-PME pour le contexte, pas comme méthode d’évaluation individuelle.
 
-### 3. Identifier les actifs et les informations essentiels
+### 3. Identifier les actifs essentiels et les informations associées
 
 **Contenu et acquis :** recenser données, équipements, comptes, applications, services externalisés, locaux et dépendances ; identifier un responsable métier et, lorsque pertinent, un responsable technique.  
 **Mise en pratique :** construire un registre initial des actifs pour le cas d’étude.  
