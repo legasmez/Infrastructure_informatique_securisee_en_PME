@@ -60,7 +60,7 @@ La structure Markdown des chapitres 1 à 9 a été normalisée, leurs tableaux c
 
 Chaque chapitre possède une carte mentale intégrée. Les cartes des chapitres 10 à 12 sont au format SVG et leurs libellés centraux ont été ajustés pour rester dans le cercle.
 
-Le format visé est le broché 6 × 9 pouces, avec un objectif de 350 pages minimum. La pagination n’est pas confirmée. Les douze chapitres représentent environ 27 800 mots et le projet final environ 3 200 mots, soit un total voisin de 31 000 mots avant les autres éléments éditoriaux et la mise en page. La pagination au format 6 × 9 pouces n’est pas confirmée ; une maquette réelle est nécessaire pour mesurer l’écart avec l’objectif de 350 pages.
+Le format visé est le broché 6 × 9 pouces, avec un objectif de 350 pages minimum. La pagination n’est pas confirmée. Le comptage brut des 12 chapitres et du projet final dans les fichiers Markdown du dépôt donne environ 33 482 mots (titres, exercices, réponses, références et autres éléments inclus). Cette mesure n’est pas un compte de mots éditorial après composition. La pagination au format 6 × 9 pouces n’est pas confirmée ; seule une maquette composée permet de mesurer l’écart avec l’objectif de 350 pages.
 
 ## Points restant à traiter avant publication
 
@@ -102,3 +102,11 @@ La relecture a repéré et corrigé trois incohérences éditoriales :
 Le contrôle des titres et de la progression confirme que les douze chapitres suivent l’ordre prévu : comprendre l’activité, recenser les actifs, inventorier et cartographier, clarifier les responsabilités, apprécier les risques, prioriser, concevoir, documenter, planifier puis contrôler. Le projet final réutilise les livrables de cette progression.
 
 **État après cette passe :** la relecture de cohérence éditoriale transversale est effectuée. Restent la vérification des références et du cadre applicable juste avant publication, ainsi que la maquette 6 × 9 pouces pour contrôler la pagination et le rendu des tableaux, cartes et schémas.
+
+## Mise à jour — Tentative de maquette 6 × 9 pouces
+
+Une composition PDF de contrôle a été tentée à partir des fichiers Markdown du dépôt, avec un format de page 6 × 9 pouces, une police serif de 11 pt et des marges intérieures de 0,7 po. La génération n’a pas produit de PDF : le moteur XeLaTeX présent dans l’environnement ne dispose pas de son format de compilation, et le moteur Tectonic n’a pas pu récupérer son bundle (réponse HTTP 403). Il n’existe donc pas de nombre de pages mesuré à consigner ; la pagination reste à vérifier dans un environnement de composition fonctionnel.
+
+Pour un broché KDP de 301 à 500 pages sans fond perdu, les consignes officielles consultées le 30 novembre 2026 indiquent une marge intérieure minimale de 0,625 po et une marge extérieure minimale de 0,25 po. La configuration de travail prévoyait une marge intérieure de 0,7 po et une marge extérieure de 0,5 po, mais elle n’a pas pu être validée par un rendu PDF. Voir les [consignes KDP relatives aux marges et à la taille de coupe](https://kdp.amazon.com/fr_FR/help/topic/GVBQ3CMEQW3W2VL6).
+
+Le total brut de 33 482 mots ne permet pas d’affirmer que le livre atteindra 350 pages. Il faudra réussir la composition réelle, examiner le rendu des tableaux, cartes et schémas, puis ajuster le manuscrit si la pagination obtenue reste sous l’objectif.
