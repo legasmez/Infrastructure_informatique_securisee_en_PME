@@ -11,7 +11,7 @@ Collection pratique consacrée à la conception et à l’amélioration d’infr
 
 ## Manuscrit
 
-Les chapitres français sont classés dans `Volume1/FR/`. Les cartes mentales sont conservées dans `Volume1/FR/mindmaps/`.
+Les chapitres français et le projet final sont classés dans `Volume1/FR/`. Les cartes mentales sont conservées dans `Volume1/FR/mindmaps/`.
 
 ## Principes éditoriaux
 
@@ -25,4 +25,4 @@ Les chapitres français sont classés dans `Volume1/FR/`. Les cartes mentales so
 
 ## État du dépôt
 
-Les chapitres 1 à 12 sont présents dans le dépôt avec leurs cartes mentales. Le projet final du volume reste à préparer.
+Les chapitres 1 à 12 et un projet final pédagogique pour Atelier Martin sont présents dans le dépôt. Le projet et l’ensemble du volume doivent encore passer une relecture éditoriale finale, une harmonisation des références et une vérification de pagination en maquette.
