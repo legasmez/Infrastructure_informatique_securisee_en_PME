@@ -77,7 +77,7 @@ Cette table est une première représentation pédagogique. Elle ne constitue pa
 
 Attribuez un identifiant à chaque entrée afin de relier inventaire, cartographie et feuille de route. Dans la colonne « état », indiquez si l’information vient de l’énoncé, si elle est confirmée par une source du cas ou si elle reste à vérifier.
 
-| ID | Actif ou service | Usage métier | Responsable à identifier | État de l’information |
+| Identifiant (ID) | Actif ou service | Usage métier | Responsable à identifier | État de l’information |
 | --- | --- | --- | --- | --- |
 | ACT-01 | Logiciel de gestion hébergé | Clients, planning, interventions | Responsable métier et contact fournisseur | Service connu ; contrat et accès à vérifier |
 | ACT-02 | Messagerie hébergée | Échanges internes et clients | Responsable métier et administrateur | Service connu ; comptes et MFA à vérifier |
@@ -97,15 +97,17 @@ Le schéma ci-dessous décrit des **dépendances à confirmer**. Il ne représen
 
 ```mermaid
 flowchart TB
-  Activites["Planification des interventions"] --> App["Logiciel de gestion hébergé"]
-  Employes["Salariés"] --> App
-  Employes --> Mail["Messagerie hébergée"]
-  Employes --> Fichiers["Serveur de fichiers local"]
-  Fichiers -. "Périmètre à confirmer" .-> Sauvegardes["Sauvegardes à vérifier"]
-  Prestataire["Prestataire informatique"] -. "Accès et périmètre à confirmer" .-> Admin["Administration des systèmes"]
-  Visiteurs["Visiteurs"] --> Invite["Wi-Fi visiteurs"]
+  Activite["Planification des interventions"] --> App["ACT-01 Logiciel de gestion hébergé"]
+  Salaries["Salariés"] --> Postes["ACT-04 Postes de travail"]
+  Postes --> Reseau["ACT-05 Réseau interne"]
+  Reseau --> App
+  Reseau --> Mail["ACT-02 Messagerie hébergée"]
+  Reseau --> Fichiers["ACT-03 Serveur de fichiers local"]
+  Fichiers -. "Périmètre à confirmer" .-> Sauvegardes["ACT-09 Sauvegardes"]
+  Prestataire["ACT-08 Prestataire informatique"] -. "Accès et périmètre à confirmer" .-> Admin["ACT-07 Comptes à privilèges"]
+  Visiteurs["Visiteurs"] --> Invite["ACT-06 Wi-Fi visiteurs"]
   Invite -. "Sortie Internet à confirmer" .-> Internet["Accès Internet"]
-  App -. "Fournisseur et dépendances à documenter" .-> Fournisseur["Fournisseur du logiciel"]
+  App -. "Fournisseur, contrat et flux à vérifier" .-> Fournisseur["Fournisseur du logiciel"]
 ```
 
 Pour chaque relation, notez :
@@ -137,11 +139,11 @@ N’attribuez pas de probabilité ou de note chiffrée. Décrivez les conséquen
 
 | Événement redouté | Conséquence métier possible | Éléments connus | Inconnues à examiner |
 | --- | --- | --- | --- |
-| Logiciel de gestion indisponible | Difficulté à planifier, retrouver les dossiers et coordonner les interventions | L’activité dépend du logiciel | Délais de support, export des données, fonctionnement dégradé |
-| Compte à privilèges compromis ou utilisé à tort | Modification de paramètres ou accès étendu aux services | Des comptes à droits étendus existent | Nombre de comptes, authentification, journalisation, usage |
-| Fichiers perdus ou serveur indisponible | Dossiers d’intervention inaccessibles | Un serveur local est utilisé | Périmètre de sauvegarde, copies disponibles, restauration |
-| Compte prestataire devenu inutile toujours actif | Accès non nécessaire à un système de l’entreprise | Un prestataire intervient | Liste des comptes, date de fin, validation du besoin |
-| Compromission d’un système essentiel par une vulnérabilité non corrigée ou un défaut de support | Interruption ou altération d’un service utilisé par l’entreprise | Versions inconnues | Inventaire logiciel, support éditeur, processus de mise à jour |
+| ACT-01 — Logiciel de gestion indisponible | Difficulté à planifier, retrouver les dossiers et coordonner les interventions | L’activité dépend du logiciel | Délais de support, export des données, fonctionnement dégradé |
+| ACT-07 — Compte à privilèges compromis ou utilisé à tort | Modification de paramètres ou accès étendu aux services | Des comptes à droits étendus existent | Nombre de comptes, authentification, journalisation, usage |
+| ACT-03 — Fichiers perdus ou serveur indisponible | Dossiers d’intervention inaccessibles | Un serveur local est utilisé | Périmètre de sauvegarde, copies disponibles, restauration |
+| ACT-08 — Compte prestataire devenu inutile toujours actif | Accès non nécessaire à un système de l’entreprise | Un prestataire intervient | Liste des comptes, date de fin, validation du besoin |
+| ACT-01/03 — Compromission d’un système essentiel par une vulnérabilité non corrigée ou un défaut de support | Interruption ou altération d’un service utilisé par l’entreprise | Versions inconnues | Inventaire logiciel, support éditeur, processus de mise à jour |
 
 Pour chaque événement, l’exercice de risque doit laisser visibles les hypothèses. Par exemple, ne concluez pas que la perte du serveur bloque toute l’activité avant d’avoir vérifié quelles données sont réellement stockées ailleurs et si elles sont exploitables.
 
@@ -173,14 +175,14 @@ La séquence A1 à A8 propose un ordre de travail pour ce cas : collecte initial
 
 | ID | Action proposée | Dépendance | Responsable à désigner | Preuve attendue |
 | --- | --- | --- | --- | --- |
-| A1 | Obtenir la liste datée des comptes à privilèges et des accès prestataires | Accès aux consoles ou rapport du prestataire | Référent informatique et prestataire | Liste examinée et validation des responsables |
-| A2 | Confirmer les services, versions et état de support | Inventaire et informations fournisseurs | Référent informatique | Registre mis à jour avec sources et inconnues |
-| A3 | Vérifier le périmètre et les résultats des sauvegardes | Documentation du service et accord du responsable | Prestataire et responsable du service | Rapport consulté et limites notées |
-| A4 | Planifier un test de restauration sûr et représentatif | Validation du périmètre, environnement et fenêtre de test | Responsable du service et prestataire | Compte rendu du test, données restaurées et limites |
-| A5 | Faire confirmer les comptes et droits par les responsables | Liste vérifiée et processus de validation | Responsables des services | Décisions consignées ; changements planifiés selon le processus interne |
-| A6 | Vérifier la séparation du Wi-Fi visiteurs et les dépendances réseau | Cartographie et intervention autorisée | Prestataire et référent interne | Résultat de vérification avec périmètre précis |
-| A7 | Documenter le fonctionnement dégradé du logiciel de gestion | Informations du fournisseur et choix métier | Responsable métier | Procédure validée et contacts utiles |
-| A8 | Mettre à jour la cartographie, les décisions et le dossier documentaire | Résultats des vérifications précédentes | Référent documentaire désigné | Versions datées, propriétaires et diffusion définis |
+| A1 | ACT-07/08 — Obtenir la liste datée des comptes à privilèges et des accès prestataires | Accès aux consoles ou rapport du prestataire | Référent informatique et prestataire | Liste examinée et validation des responsables |
+| A2 | ACT-01 à ACT-06 — Confirmer les services, versions et état de support | Inventaire et informations fournisseurs | Référent informatique | Registre mis à jour avec sources et inconnues |
+| A3 | ACT-09 — Vérifier le périmètre et les résultats des sauvegardes | Documentation du service et accord du responsable | Prestataire et responsable du service | Rapport consulté et limites notées |
+| A4 | ACT-09 — Planifier un test de restauration sûr et représentatif | Validation du périmètre, environnement et fenêtre de test | Responsable du service et prestataire | Compte rendu du test, données restaurées et limites |
+| A5 | ACT-07/08 — Faire confirmer les comptes et droits par les responsables | Liste vérifiée et processus de validation | Responsables des services | Décisions consignées ; changements planifiés selon le processus interne |
+| A6 | ACT-05/06 — Vérifier la séparation du Wi-Fi visiteurs et les dépendances réseau | Cartographie et intervention autorisée | Prestataire et référent interne | Résultat de vérification avec périmètre précis |
+| A7 | ACT-01 — Documenter le fonctionnement dégradé du logiciel de gestion | Informations du fournisseur et choix métier | Responsable métier | Procédure validée et contacts utiles |
+| A8 | Dossier — Mettre à jour la cartographie, les décisions et le dossier documentaire | Résultats des vérifications précédentes | Référent documentaire désigné | Versions datées, propriétaires et diffusion définis |
 
 Découpez une action si elle mélange vérification, décision et changement technique. Ne marquez pas un achat comme preuve que la mesure fonctionne. Si une action est différée, notez qui accepte le risque restant, pourquoi et quand la décision sera réexaminée.
 
