@@ -73,3 +73,10 @@ Le format visé est le broché 6 × 9 pouces, avec un objectif de 350 pages mini
 ## Décision de contrôle
 
 **Les chapitres 1 à 12 constituent un manuscrit de travail cohérent et sourcé pour le volume 1.** Le contrôle des chapitres est terminé. Le volume ne peut pas encore être considéré comme prêt à publier tant que le projet final, la relecture complète, la vérification des références et la maquette de pagination ne sont pas terminés.
+
+
+## Mise à jour — Projet final rédigé le 30 novembre 2026
+
+Le projet final « Atelier Martin » est maintenant ajouté dans le manuscrit et relié à la table des matières. Il regroupe inventaire, cartographie de dépendances, rôles, analyse qualitative, architecture cible, feuille de route, contrôle documentaire et corrigé indicatif. Les données du cas sont explicitement fictives et les informations manquantes restent signalées comme points à vérifier.
+
+Le contrôle final des chapitres 1 à 12 reste valide pour son périmètre. Le projet final lui-même devra faire l’objet d’une vérification de sources, de cohérence avec les chapitres et de rendu avant la relecture complète et la maquette de pagination.
