@@ -26,4 +26,4 @@ Les chapitres français et le projet final sont classés dans `Volume1/FR/`. Les
 
 ## État du dépôt
 
-Les chapitres 1 à 12 et un projet final pédagogique pour Atelier Martin sont présents dans le dépôt. Le projet et l’ensemble du volume doivent encore passer une relecture éditoriale finale, une harmonisation des références et une vérification de pagination en maquette.
+Les chapitres 1 à 12 et le projet final pédagogique Atelier Martin sont présents dans le dépôt. Les références des chapitres 1 à 9 ont été harmonisées et datées au 30 novembre 2026 ; le contrôle du projet final est documenté. Restent la relecture transversale du manuscrit et la maquette 6 × 9 pouces pour vérifier le rendu et la pagination réelle face à l’objectif de 350 pages.
