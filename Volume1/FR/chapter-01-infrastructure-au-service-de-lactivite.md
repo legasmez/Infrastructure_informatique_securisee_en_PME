@@ -78,7 +78,7 @@ Cette représentation sert à réfléchir et à organiser l’inventaire. Elle n
 
 L’exemple suivant est fictif. Il sert uniquement à illustrer la démarche et ne décrit pas une entreprise réelle.
 
-L’atelier fictif « Atelier Martin » répare des équipements électroménagers. Il compte huit salariés. Les demandes des clients arrivent par téléphone ou par courriel. Une personne enregistre les demandes dans un logiciel de gestion. Les techniciens consultent les interventions prévues, saisissent leurs comptes rendus et indiquent les pièces utilisées. La responsable prépare les factures à partir des dossiers d’intervention.
+L’entreprise fictive « Atelier Martin » répare des équipements électroménagers. Elle compte vingt salariés, comme dans le cas d’étude repris dans les chapitres suivants. Les demandes des clients arrivent par téléphone ou par courriel. Une personne enregistre les demandes dans un logiciel de gestion. Les techniciens consultent les interventions prévues, saisissent leurs comptes rendus et indiquent les pièces utilisées. La responsable prépare les factures à partir des dossiers d’intervention.
 
 On peut décrire une partie de son fonctionnement ainsi :
 | Activité | Service numérique utilisé | Éléments dont le service dépend |
