@@ -86,3 +86,19 @@ Le contrôle final des chapitres 1 à 12 reste valide pour son périmètre. Le p
 Le projet final Atelier Martin a fait l’objet d’une revue distincte. Les corrections portent sur la cartographie (dépendances à confirmer et identifiants ACT), le développement de l’acronyme MFA, la formulation de l’événement de risque et la clarification de l’ordre indicatif des actions. Les liens vers les sources officielles et leurs dates ou versions disponibles ont été vérifiés.
 
 Le projet est conforme comme exercice pédagogique. Le contrôle de son contenu est terminé ; restent la validation du rendu Mermaid et des tableaux dans la maquette 6 × 9 pouces ainsi que la relecture transversale du volume assemblé.
+
+
+## Mise à jour — Relecture transversale du volume 1
+
+**Date :** 30 novembre 2026  
+**Périmètre :** titres du plan et de la table des matières, continuité des exemples Atelier Martin, présence et ordre des cartes mentales, renvois entre chapitres, organisation du manuscrit.
+
+La relecture a repéré et corrigé trois incohérences éditoriales :
+
+- Le chapitre 1 indiquait huit salariés pour Atelier Martin, alors que les chapitres 8 et le projet final retiennent vingt salariés. Le cas est maintenant harmonisé à vingt salariés.
+- Le chapitre 2 contenait deux titres « Carte mentale » et un paragraphe descriptif parasite avant l’image. Le doublon a été supprimé ; le chapitre conserve une seule carte intégrée après ses sources, comme les autres chapitres.
+- Le titre du chapitre 3 a été reformulé en « Identifier les actifs essentiels et les informations associées », puis aligné dans le manuscrit, le plan détaillé et la table des matières.
+
+Le contrôle des titres et de la progression confirme que les douze chapitres suivent l’ordre prévu : comprendre l’activité, recenser les actifs, inventorier et cartographier, clarifier les responsabilités, apprécier les risques, prioriser, concevoir, documenter, planifier puis contrôler. Le projet final réutilise les livrables de cette progression.
+
+**État après cette passe :** la relecture de cohérence éditoriale transversale est effectuée. Restent la vérification des références et du cadre applicable juste avant publication, ainsi que la maquette 6 × 9 pouces pour contrôler la pagination et le rendu des tableaux, cartes et schémas.
