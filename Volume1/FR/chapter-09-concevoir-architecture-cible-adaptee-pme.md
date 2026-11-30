@@ -1,6 +1,8 @@
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
+
 # Chapitre 9 — Définir une architecture cible proportionnée
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - partir des besoins métier pour dessiner une architecture cible ;
@@ -9,7 +11,7 @@
 - intégrer les accès d’administration, les accès distants et les prestataires ;
 - prévoir la sécurité dans l’exploitation quotidienne et les évolutions futures.
 
-### 9.1 De l’existant à une architecture cible
+## 9.1 De l’existant à une architecture cible
 
 L’inventaire et la cartographie des chapitres précédents décrivent la situation actuelle. L’architecture cible représente une situation future souhaitée : les services nécessaires à l’activité y restent accessibles, tandis que les accès inutiles ou trop larges sont réduits.
 
@@ -23,7 +25,7 @@ L’ANSSI présente l’architecture sécurisée comme un ensemble de choix de c
 
 Une architecture cible n’est donc pas nécessairement un grand schéma complexe. Pour une petite entreprise, un diagramme simple accompagné d’une liste de flux peut suffire à clarifier les décisions.
 
-### 9.2 Définir les besoins avant de choisir les solutions
+## 9.2 Définir les besoins avant de choisir les solutions
 
 Avant de choisir des équipements, des services cloud ou une configuration réseau, écrivez les besoins auxquels l’architecture doit répondre.
 
@@ -38,7 +40,7 @@ Par exemple :
 
 Cette étape évite de confondre un produit avec un objectif. Acheter un pare-feu, un antivirus ou une solution cloud ne constitue pas, à lui seul, une architecture.
 
-### 9.3 Organiser le système en zones
+## 9.3 Organiser le système en zones
 
 Une zone est un ensemble de systèmes ou d’équipements dont les besoins de sécurité et les usages sont suffisamment proches pour être gérés de manière cohérente. Les zones ne sont pas obligatoirement des réseaux physiques distincts : elles peuvent être séparées logiquement, à condition que les contrôles soient correctement configurés et maintenus.
 
@@ -57,7 +59,7 @@ L’ANSSI recommande le cloisonnement pour limiter les communications et réduir
 
 La CNIL recommande également de cloisonner le réseau afin de réduire l’impact d’une compromission, dans le cadre de la protection des données personnelles. CNIL
 
-### 9.4 Décrire les flux autorisés
+## 9.4 Décrire les flux autorisés
 
 Une fois les zones identifiées, décrivez les communications nécessaires entre elles. Pour chaque flux, précisez :
 - la zone de départ ;
@@ -81,7 +83,7 @@ Une matrice de flux peut ressembler à ceci :
 
 Ce tableau reste volontairement générique. Les protocoles, ports et règles précises dépendent des applications et de l’architecture réellement utilisées.
 
-### 9.5 Protéger l’administration
+## 9.5 Protéger l’administration
 
 Les comptes et postes d’administration peuvent donner accès à une grande partie du système d’information. Leur usage doit donc être limité aux personnes et opérations qui le nécessitent.
 
@@ -97,7 +99,7 @@ L’ANSSI publie des recommandations détaillées pour l’administration sécur
 
 Pour une architecture reposant sur Active Directory, l’ANSSI publie des recommandations spécifiques : une mauvaise administration et un cloisonnement insuffisant figurent parmi les causes observées de compromission. Ces recommandations sont particulièrement pertinentes si l’entreprise s’appuie sur cet annuaire, mais elles ne sont pas un guide général pour tous les environnements. MesServicesCyber
 
-### 9.6 Encadrer les accès distants et les prestataires
+## 9.6 Encadrer les accès distants et les prestataires
 
 L’accès distant est parfois indispensable : télétravail, maintenance, support ou administration d’un service hébergé. Chaque accès doit avoir un objectif identifié, un utilisateur ou prestataire responsable et une méthode de protection adaptée.
 
@@ -113,7 +115,7 @@ Ne donnez pas à un prestataire un accès permanent et général « au cas où �
 
 L’ANSSI dispose d’un guide consacré à l’interconnexion d’un système d’information à Internet. Il présente des principes de conception d’une passerelle sécurisée ; son niveau technique nécessite de l’adapter à l’architecture de la PME. MesServicesCyber
 
-### 9.7 Séparer les visiteurs et les systèmes moins maîtrisés
+## 9.7 Séparer les visiteurs et les systèmes moins maîtrisés
 
 Les visiteurs, équipements personnels ou matériels de prestataires ne doivent pas bénéficier automatiquement des mêmes accès que les postes professionnels gérés par l’entreprise.
 
@@ -123,27 +125,27 @@ L’ANSSI rappelle que les systèmes non maîtrisés ou tiers doivent être isol
 
 Il faut aussi considérer les appareils connectés dont la fonction première n’est pas l’informatique : imprimantes, caméras, systèmes de contrôle d’accès ou équipements de production. Leur présence dans le réseau doit être connue et leurs communications limitées au besoin réel.
 
-### 9.8 Intégrer les sauvegardes, la supervision et l’évolution
+## 9.8 Intégrer les sauvegardes, la supervision et l’évolution
 
 L’architecture cible doit prévoir les moyens d’exploiter et de maintenir le système, pas seulement son fonctionnement initial.
 
-#### Sauvegardes
+### Sauvegardes
 
 Identifiez les données et services à sauvegarder, les systèmes qui y accèdent et les protections contre la suppression ou le chiffrement simultané des données et des copies. La conception doit rendre possibles des tests de restauration.
 
-#### Supervision et journaux
+### Supervision et journaux
 
 Déterminez quels événements doivent être visibles, où ils sont collectés et qui réagit aux alertes. Une collecte de journaux qui n’est jamais consultée ne garantit pas qu’un incident sera détecté.
 
-#### Mises à jour et maintenance
+### Mises à jour et maintenance
 
 Prévoyez comment les équipements et logiciels seront mis à jour, comment les changements seront testés et qui intervient lorsqu’un composant n’est plus maintenu.
 
-#### Évolutivité
+### Évolutivité
 
 Documentez les choix qui devront être revus si l’entreprise grandit, déménage, adopte de nouveaux services ou modifie ses activités. Une architecture cible doit aider aux décisions futures plutôt que figer des choix arbitraires.
 
-### 9.9 Éviter la complexité inutile
+## 9.9 Éviter la complexité inutile
 
 Une architecture plus complexe n’est pas automatiquement plus sûre. Chaque zone, équipement et règle supplémentaire doit pouvoir être exploité et maintenu.
 
@@ -156,7 +158,7 @@ Pour une PME, il est préférable de commencer par une représentation compréhe
 6. les points restant à vérifier.
 Si l’entreprise ne possède pas les compétences nécessaires pour concevoir ou configurer correctement ces éléments, elle peut se faire accompagner. Cybermalveillance.gouv.fr propose une mise en relation avec des prestataires labellisés ExpertCyber pour aider les professionnels à sécuriser leur système d’information. Assistance aux victimes de cybermalveillance
 
-### 9.10 Exemple fictif : Atelier Martin
+## 9.10 Exemple fictif : Atelier Martin
 
 Atelier Martin utilise un logiciel de gestion, un serveur de fichiers, des postes de travail, du Wi-Fi interne et un accès invité. Un prestataire assure la maintenance de certains serveurs.
 
@@ -166,7 +168,7 @@ Avant de déployer ces changements, l’entreprise doit confirmer les flux réel
 
 Cet exemple illustre une démarche de conception. Il ne fournit pas de configuration technique prête à appliquer : celle-ci dépend des équipements, des logiciels et des besoins propres à l’entreprise.
 
-### Exercice — Dessiner une architecture cible simple
+## Exercice — Dessiner une architecture cible simple
 
 À partir de l’inventaire et de la cartographie réalisés dans les chapitres précédents :
 1. listez les services essentiels à l’activité ;
@@ -179,7 +181,7 @@ Cet exemple illustre une démarche de conception. Il ne fournit pas de configura
 8. associez à chaque changement un responsable et une étape de test.
 Ne définissez pas de règles techniques détaillées sans vérifier les besoins des applications concernées. Une règle incorrecte peut interrompre le fonctionnement métier.
 
-### Questions de compréhension
+## Questions de compréhension
 
 1. Pourquoi l’architecture cible doit-elle partir des besoins métier ?
 2. Qu’appelle-t-on une zone dans un système d’information ?
@@ -188,7 +190,7 @@ Ne définissez pas de règles techniques détaillées sans vérifier les besoins
 5. Que faut-il vérifier avant de restreindre une communication réseau ?
 6. Pourquoi l’administration nécessite-t-elle une attention particulière ?
 
-### Réponses attendues
+## Réponses attendues
 
 1. L’architecture doit répondre aux activités, services, données et contraintes de l’entreprise. Partir des besoins évite de choisir un produit avant de savoir quel problème résoudre.
 2. Une zone regroupe des systèmes ayant des usages et besoins de sécurité suffisamment proches pour être gérés de façon cohérente. La séparation peut être logique ou physique selon l’architecture.
@@ -197,7 +199,7 @@ Ne définissez pas de règles techniques détaillées sans vérifier les besoins
 5. Il faut confirmer les besoins des applications et services, vérifier la cartographie et les dépendances, coordonner les parties concernées, puis tester la règle et prévoir une correction en cas de blocage.
 6. Un compte d’administration peut permettre des changements étendus. Limiter et distinguer ces accès, protéger leur authentification et garder des traces réduit les conséquences d’une erreur ou d’une compromission.
 
-### À retenir
+## À retenir
 
 - L’architecture cible décrit l’organisation souhaitée du SI en fonction des risques et des besoins.
 - Le cloisonnement peut limiter la propagation d’une compromission.
@@ -206,7 +208,7 @@ Ne définissez pas de règles techniques détaillées sans vérifier les besoins
 - Une architecture doit pouvoir être exploitée, testée et maintenue par l’entreprise ou son prestataire.
 - Les exemples de zones ne constituent pas un modèle obligatoire pour toutes les PME.
 
-### Sources et repères
+## Sources et repères
 
 - ANSSI, Architecture sécurisée de SI. MesServicesCyber
 - ANSSI, Guide pratique pour les TPE et PME. messervices.cyber.gouv.fr
@@ -214,6 +216,6 @@ Ne définissez pas de règles techniques détaillées sans vérifier les besoins
 - CNIL, Protéger le réseau informatique. CNIL
 - ANSSI, Recommandations relatives à l’interconnexion d’un SI à Internet.
 
-### Carte mentale — Chapitre 9
+## Carte mentale — Chapitre 9
 
 ![Carte mentale du chapitre 9](mindmaps/chapter-09-architecture-cible.png)
