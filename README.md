@@ -8,6 +8,7 @@ Collection pratique consacrée à la conception et à l’amélioration d’infr
 - [Plan pédagogique détaillé du volume 1](Volume1/PLAN-DETAILLE.md)
 - [Table des matières et état d’avancement](TABLE-OF-CONTENTS.md)
 - [Batterie de contrôle finale des chapitres 1 à 12](research/notes/audit-final-volume1-ch01-ch12-2026-11-30.md)
+- [Batterie de contrôle du projet final](research/notes/audit-projet-final-atelier-martin-2026-11-30.md)
 
 ## Manuscrit
 
