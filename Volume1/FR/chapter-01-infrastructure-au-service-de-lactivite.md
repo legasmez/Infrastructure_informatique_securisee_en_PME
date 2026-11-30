@@ -1,8 +1,8 @@
-# Volume 1 — Évaluer et concevoir une infrastructure sécurisée
+**Volume 1 — Évaluer et concevoir une infrastructure sécurisée**
 
-## Chapitre 1 — L’infrastructure au service de l’activité
+# Chapitre 1 — L’infrastructure au service de l’activité
 
-### Objectifs du chapitre
+## Objectifs du chapitre
 
 À la fin de ce chapitre, vous saurez :
 - expliquer ce que recouvre l’infrastructure informatique d’une PME ;
@@ -10,7 +10,7 @@
 - repérer les dépendances entre personnes, données, équipements, logiciels et prestataires ;
 - commencer à décrire ces dépendances sans supposer que l’entreprise dispose d’une équipe informatique dédiée.
 
-### 1.1 Pourquoi commencer par l’activité de l’entreprise ?
+## 1.1 Pourquoi commencer par l’activité de l’entreprise ?
 
 Lorsqu’une entreprise souhaite améliorer sa sécurité informatique, la première réaction consiste souvent à parler de matériel ou de logiciels : remplacer le pare-feu, installer un antivirus, changer de serveur ou ajouter un outil de sauvegarde.
 
@@ -21,7 +21,7 @@ Quels services numériques sont nécessaires pour que l’entreprise puisse trav
 
 Cette question n’est pas une formule de calcul ni une méthode officielle en elle-même. C’est le point de départ pédagogique du livre. Il correspond à l’approche recommandée par Cybermalveillance.gouv.fr : établir un état des lieux, recenser les actifs numériques, comprendre leur importance pour l’organisation, puis définir les actions à mener. 
 
-### 1.2 Que désigne le mot « infrastructure » ?
+## 1.2 Que désigne le mot « infrastructure » ?
 
 Dans ce livre, le mot infrastructure désigne les éléments techniques et organisationnels qui permettent aux utilisateurs d’accéder aux outils numériques de l’entreprise.
 
@@ -39,7 +39,7 @@ La frontière de l’infrastructure ne s’arrête donc pas nécessairement à l
 
 L’ANSSI distingue notamment le recensement des systèmes d’information et la maîtrise de l’écosystème dans son Référentiel Cyber France. Ce référentiel est actuellement diffusé comme document de travail ; il ne doit pas être présenté ici comme une obligation générale pour toutes les PME. 
 
-### 1.3 Activité, service numérique et composant technique
+## 1.3 Activité, service numérique et composant technique
 
 Pour éviter de commencer par une liste décousue d’équipements, utilisons trois niveaux.
 L’activité métier
@@ -74,7 +74,7 @@ Comptes, appareils, logiciels, réseau, données et fournisseurs
 
 Cette représentation sert à réfléchir et à organiser l’inventaire. Elle ne constitue pas à elle seule une cartographie technique complète.
 
-### 1.4 Exemple pédagogique : une petite entreprise de réparation
+## 1.4 Exemple pédagogique : une petite entreprise de réparation
 
 L’exemple suivant est fictif. Il sert uniquement à illustrer la démarche et ne décrit pas une entreprise réelle.
 
@@ -94,7 +94,7 @@ Si la messagerie devient indisponible, les demandes de nouveaux clients peuvent 
 
 L’objectif à ce stade n’est pas de prédire tous les incidents. Il s’agit de rendre visibles les liens entre le travail quotidien et les moyens numériques qui le soutiennent.
 
-### 1.5 Les dépendances qu’il faut repérer
+## 1.5 Les dépendances qu’il faut repérer
 
 Un service numérique peut dépendre de plusieurs catégories d’éléments.
 Les personnes et les comptes
@@ -112,7 +112,7 @@ Un fournisseur peut héberger la messagerie, maintenir le logiciel métier, gér
 
 La CNIL rappelle que lorsqu’un prestataire traite des données personnelles pour le compte d’une entreprise, le contrat doit encadrer les obligations des parties, notamment en matière de sécurité. Ce point concerne les traitements de données personnelles et doit être traité avec cette précision. 
 
-### 1.6 Ne pas confondre propriété et dépendance
+## 1.6 Ne pas confondre propriété et dépendance
 
 Une erreur fréquente consiste à ne recenser que les équipements achetés et présents dans les locaux.
 
@@ -126,7 +126,7 @@ Ces services restent importants pour l’activité. Le fait qu’un fournisseur 
 
 Dans sa méthode destinée aux dirigeants, Cybermalveillance.gouv.fr recommande justement d’inclure dans l’état des lieux les actifs numériques internes et externalisés ainsi que leurs responsables. 
 
-### 1.7 Ce que ce premier état des lieux ne permet pas encore d’affirmer
+## 1.7 Ce que ce premier état des lieux ne permet pas encore d’affirmer
 
 À la fin de ce chapitre, vous aurez commencé à décrire les activités et les services numériques. Vous ne pourrez pas encore conclure :
 - que les données sont correctement sauvegardées ;
@@ -137,7 +137,7 @@ Dans sa méthode destinée aux dirigeants, Cybermalveillance.gouv.fr recommande 
 - que l’entreprise respecte toutes ses obligations réglementaires.
 Ces conclusions nécessitent des informations et des vérifications qui seront abordées dans les chapitres suivants. Une liste d’actifs ou un schéma de dépendances est un support de travail ; ce n’est ni un audit technique ni une certification.
 
-### 1.8 Exercice — Décrire une activité et ses dépendances
+## 1.8 Exercice — Décrire une activité et ses dépendances
 
 Choisissez une activité numérique de votre entreprise ou utilisez l’activité fictive « traiter une commande client ».
 
@@ -156,7 +156,7 @@ Complétez les lignes suivantes :
 
 Ne cherchez pas à deviner les réponses. Inscrivez « à vérifier » lorsque l’information n’est pas connue. Cette mention est utile : elle transforme une supposition invisible en tâche de vérification.
 
-### 1.9 Résumé du chapitre
+## 1.9 Résumé du chapitre
 
 - L’infrastructure comprend les éléments internes et externalisés qui soutiennent les services numériques.
 - Pour la comprendre, partez des activités de l’entreprise, puis identifiez les services numériques et leurs dépendances.
@@ -165,7 +165,7 @@ Ne cherchez pas à deviner les réponses. Inscrivez « à vérifier » lorsque l
 - Les hypothèses doivent être visibles et les informations inconnues doivent être vérifiées.
 - Les obligations réglementaires ne s’appliquent pas automatiquement de la même façon à toutes les entreprises.
 
-### Vérification des acquis
+## Vérification des acquis
 
 1. Quelle différence faites-vous entre une activité métier et un service numérique ?
 2. Pourquoi un service cloud doit-il figurer dans l’état des lieux d’une PME ?
@@ -179,12 +179,12 @@ Réponses attendues :
 4. « À vérifier », puis définir qui recherchera l’information.
 5. Parce qu’il décrit ce qui existe, mais ne vérifie pas les configurations, protections et pratiques en place.
 
-### Sources du chapitre
+## Sources du chapitre
 
 - ANSSI, Référentiel Cyber France (ReCyF), version de travail et état de publication à vérifier avant chaque édition ; objectifs portant sur le recensement des systèmes d’information et la gouvernance.
 - Cybermalveillance.gouv.fr, Comment piloter sa cybersécurité ?, mise à jour du 5 octobre 2026.
 - CNIL, Guide de la sécurité des données personnelles, édition 2024.
 
-### Carte mentale — Chapitre 1
+## Carte mentale — Chapitre 1
 
 ![Carte mentale du chapitre 1](mindmaps/chapter-01-infrastructure-pme.png)
