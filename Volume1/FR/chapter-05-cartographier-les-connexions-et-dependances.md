@@ -235,6 +235,7 @@ L’ANSSI indique qu’une cartographie peut soutenir la protection, la défense
 7. marquez chaque relation inconnue « à vérifier » ;
 8. faites relire la carte par une personne métier et une personne technique, si possible.
 Tableau d’accompagnement
+
 | Élément de départ | Élément lié | Type de relation | Source | État |
 | --- | --- | --- | --- | --- |
 | Activité de commande | Messagerie | Utilisée pour recevoir les demandes | Équipe d’accueil | Confirmé |
