@@ -80,6 +80,7 @@ Séparer ces rôles aide à éviter qu’une décision technique soit prise sans
 ## 6.4 Établir un registre des comptes et des accès
 
 Le tableau ci-dessous est un modèle pédagogique. Il n’est pas un formulaire officiel et doit être adapté aux outils de l’entreprise.
+
 | Champ | Exemple |
 | --- | --- |
 | Identifiant du compte ou de l’accès | ACC-014 |
@@ -168,6 +169,7 @@ Une matrice de responsabilités peut aider une PME à éviter les zones floues. 
 Cette matrice est un outil d’organisation, pas une obligation universelle. Le ReCyF cite le RACI parmi les exemples possibles d’organisation pour les entités concernées par ses mesures de gouvernance. 
 
 Exemple fictif :
+
 | Action | Direction | Responsable métier | Prestataire informatique | Salarié concerné |
 | --- | --- | --- | --- | --- |
 | Demander un nouvel accès | I | A | R | C |
@@ -214,6 +216,7 @@ Le registre doit aider à gouverner les accès, sans devenir une liste de connex
 ## 6.11 Exercice — Cartographier les responsabilités d’un service
 
 Choisissez un service numérique recensé précédemment.
+
 | Question | Réponse |
 | --- | --- |
 | Quel service ou application est concerné ? |  |
