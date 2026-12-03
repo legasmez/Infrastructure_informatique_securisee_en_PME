@@ -141,6 +141,7 @@ Cette organisation est une proposition pédagogique pour rendre l’inventaire p
 ## 3.5 Quelles informations noter ?
 
 Un inventaire initial peut contenir les champs suivants :
+
 | Champ proposé | À quoi il sert |
 | --- | --- |
 | Identifiant | Distinguer l’élément des autres entrées |
@@ -191,6 +192,7 @@ Une information inconnue ne doit pas être remplacée par une supposition. Il es
 - contradictoire si deux sources donnent des réponses différentes ;
 - retiré si l’élément n’est plus utilisé, après confirmation.
 Exemple :
+
 | Élément | Information connue | État | Action de suivi |
 | --- | --- | --- | --- |
 | Logiciel de facturation | Application en ligne utilisée par la comptabilité | Confirmé par l’équipe | Identifier le fournisseur et les modalités de sauvegarde |
@@ -202,6 +204,7 @@ Cette manière de travailler rend visibles les limites de l’inventaire et aide
 ## 3.8 Exemple pédagogique : premier inventaire d’Atelier Martin
 
 L’exemple d’« Atelier Martin » est fictif et poursuit le cas présenté dans les chapitres précédents.
+
 | Identifiant | Élément | Catégorie | Usage métier | Responsable ou source à vérifier |
 | --- | --- | --- | --- | --- |
 | ACT-01 | Traitement des demandes clients | Activité | Recevoir et organiser les demandes | Responsable administrative |
@@ -227,6 +230,7 @@ Pour une PME, la règle pratique peut être simple : lorsqu’un changement touc
 Choisissez une activité métier de votre entreprise, ou utilisez l’exemple fictif « préparer une intervention client ».
 
 Complétez le tableau :
+
 | Catégorie | Éléments à recenser | Responsable ou source | État de l’information |
 | --- | --- | --- | --- |
 | Activité métier |  |  |  |
