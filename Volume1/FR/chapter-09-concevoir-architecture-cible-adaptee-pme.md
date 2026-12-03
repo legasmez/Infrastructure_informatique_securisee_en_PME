@@ -30,6 +30,7 @@ Une architecture cible n’est donc pas nécessairement un grand schéma complex
 Avant de choisir des équipements, des services cloud ou une configuration réseau, écrivez les besoins auxquels l’architecture doit répondre.
 
 Par exemple :
+
 | Besoin métier | Question de conception |
 | --- | --- |
 | Utiliser le logiciel de gestion | Quels postes et comptes doivent pouvoir y accéder ? |
@@ -74,6 +75,7 @@ La règle de conception à retenir est simple : n’autoriser que les communicat
 Cela ne signifie pas que toute communication doit être bloquée sans analyse. Un blocage mal préparé peut interrompre un service métier ou empêcher une sauvegarde. Les règles doivent être établies à partir de la cartographie, vérifiées avec les responsables concernés et testées lors de leur mise en œuvre.
 
 Une matrice de flux peut ressembler à ceci :
+
 | Source | Destination | Usage | Décision |
 | --- | --- | --- | --- |
 | Postes utilisateurs | Application métier | Utilisation quotidienne | Autoriser selon le besoin identifié |
