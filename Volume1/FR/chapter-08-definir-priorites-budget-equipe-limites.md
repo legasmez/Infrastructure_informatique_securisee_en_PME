@@ -26,6 +26,7 @@ Prioriser ne signifie pas ignorer les autres risques. Cela signifie organiser le
 Une action doit répondre à un problème identifié. Avant de la planifier, reliez-la à un risque et à une conséquence pour l’entreprise.
 
 Par exemple :
+
 | Risque observé | Conséquence possible | Exemple d’action |
 | --- | --- | --- |
 | Comptes administrateurs insuffisamment protégés | Prise de contrôle de services essentiels | Renforcer l’authentification et limiter les privilèges |
@@ -71,6 +72,7 @@ Repérez ces dépendances pour éviter de planifier une action à une date irré
 ## 8.4 Utiliser des horizons de traitement
 
 L’organisation proposée ici est un outil pédagogique, et non une classification officielle. Elle aide à rendre le plan lisible et doit être adaptée à la situation de la PME.
+
 | Horizon de travail | Type de situation | Exemple de décision |
 | --- | --- | --- |
 | À traiter rapidement | Risque élevé, exposition importante ou protection de base absente | Réduire l’exposition et décider immédiatement des mesures temporaires |
@@ -109,6 +111,7 @@ Une action n’est pas achevée simplement parce qu’un achat a été effectué
 ## 8.8 Construire un registre de suivi
 
 Le tableau suivant est un modèle de travail pédagogique, pas un formulaire officiel. Il peut être simplifié pour une petite équipe.
+
 | Champ | Question à renseigner |
 | --- | --- |
 | Identifiant | Comment retrouver cette action ? |
