@@ -86,6 +86,7 @@ La gravité désigne l’importance des conséquences possibles pour l’activit
 Il n’existe pas une échelle universelle adaptée à chaque entreprise et à chaque service. Une PME peut définir des niveaux descriptifs pour faciliter les discussions, à condition d’expliquer leur sens et de les utiliser de façon cohérente.
 
 Exemple d’échelle pédagogique :
+
 | Niveau descriptif | Exemple d’interprétation à adapter |
 | --- | --- |
 | Limité | L’activité continue avec une gêne locale et une solution de remplacement simple |
@@ -112,6 +113,7 @@ Dans cet ouvrage, nous n’attribuons pas de probabilité numérique sans métho
 ## 7.7 Une première appréciation qualitative pour préparer la décision
 
 Pour une PME qui débute, une première fiche par activité peut servir à rassembler les informations avant de choisir une méthode plus formelle.
+
 | Élément | Question de travail |
 | --- | --- |
 | Activité | Quelle activité doit être protégée ? |
@@ -164,6 +166,7 @@ Conséquences à examiner
 - Les comptes rendus pourraient être saisis plus tard, si une procédure temporaire existe.
 - La facturation pourrait être retardée si les informations d’intervention ne sont pas disponibles.
 Informations confirmées ou à vérifier
+
 | Élément | État |
 | --- | --- |
 | Les techniciens consultent le logiciel avant leurs déplacements | Confirmé dans l’exemple |
@@ -177,6 +180,7 @@ Informations confirmées ou à vérifier
 ## 7.11 Exercice — Décrire un événement redouté
 
 Choisissez une activité de votre entreprise ou utilisez l’exemple fictif du logiciel de gestion.
+
 | Élément | Réponse |
 | --- | --- |
 | Activité métier concernée |  |
