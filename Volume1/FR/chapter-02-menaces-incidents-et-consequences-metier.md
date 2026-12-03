@@ -175,6 +175,7 @@ Ne transformez pas une hypothèse en fait. Si vous ne savez pas si les sauvegard
 ## 2.10 Exercice — Décrire un scénario sans inventer de score
 
 Choisissez un service numérique de votre entreprise ou reprenez le logiciel de gestion de l’exemple fictif.
+
 | Élément | Réponse |
 | --- | --- |
 | Activité métier soutenue |  |
